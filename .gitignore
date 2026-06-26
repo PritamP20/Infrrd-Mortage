@@ -1,0 +1,8 @@
+DataSet/
+DataSet */
+__pycache__/
+*.pyc
+.env
+FAQ.md
+EXPLANATION.md
+.env.local

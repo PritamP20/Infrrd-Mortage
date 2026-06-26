@@ -1,0 +1,6759 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "DataSet",
+  "total_pages": 24,
+  "coord_system": {
+    "space": "pdf_points",
+    "origin": "top_left",
+    "bbox_format": "x0_y0_x1_y1",
+    "raster_dpi": 150
+  },
+  "render_mode": "mixed",
+  "documents": [
+    {
+      "doc_instance_id": "unknown#1",
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "start_page": 0,
+      "end_page": 23,
+      "page_count": 24,
+      "instance_ordinal": 1,
+      "distinguishing_attr": null
+    }
+  ],
+  "pages": [
+    {
+      "page_index": 0,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": true,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 1,
+      "total_pages_in_doc": 24,
+      "boundary": "start",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0000"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE\nCORPORATE PROFILES\nA curated snapshot of 6 featured organizations \u2014 2024 edition.\nGutierrez, Kelley and\nGUTI\nMiller\n\u201cFrom concept to scale.\u201d\nINDUSTRY HEADQUARTERS\nGourmet Pet Food Andradeville, AL\nFOUNDED EMPLOYEES\n2003 240\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$2,161,000,000.00 Vanessa Ray www.gutierrezkelleyand.com\nSalinas\nSALI\nPLC\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nGourmet Pet Food Lake Robert, AR\nFOUNDED EMPLOYEES\n1981 240\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$128,000,000.00 Christopher Green MD www.salinasplc.com",
+      "fragment_ids": [
+        "frag_0_0"
+      ]
+    },
+    {
+      "page_index": 1,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 2,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0000"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Long\nLONG\nPLC\n\u201cPowering the connected world.\u201d\nINDUSTRY HEADQUARTERS\nBiotechnology Frazierville, AR\nFOUNDED EMPLOYEES\n2019 85\nANNUAL REVENUE CHIEF EXECUTIVE\n$5,057,000,000.00 Julie Ramirez\nWEBSITE\nwww.longplc.com\nMiller\nMILL\nLLC\n\u201cFrom concept to scale.\u201d\nINDUSTRY HEADQUARTERS\nOutdoor Apparel South Tarachester, WA\nFOUNDED EMPLOYEES\n1994 15,000\nANNUAL REVENUE CHIEF EXECUTIVE\n$456,000,000.00 Shawn Gross\nWEBSITE\nwww.millerllc.com",
+      "fragment_ids": [
+        "frag_1_0"
+      ]
+    },
+    {
+      "page_index": 2,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 3,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": false,
+      "table_ids": [],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Waters-\nWATE\nRamirez\n\u201cFrom concept to scale.\u201d\nINDUSTRY HEADQUARTERS\nRenewable Energy Christianton, NE\nFOUNDED EMPLOYEES\n1979 3,400\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$3,361,000,000.00 Troy King www.watersramirez.com\nStafford, Burke and\nSTAF\nReed\n\u201cWhere ideas take flight.\u201d\nINDUSTRY HEADQUARTERS\nIndustrial Automation Johnsonstad, NC\nFOUNDED EMPLOYEES\n2018 240\nANNUAL REVENUE CHIEF EXECUTIVE\n$3,237,000,000.00 Steven Delacruz\nWEBSITE\nwww.staffordburkeandre.com\nThis brochure is provided for general informational purposes only and does not constitute an offer,\nsolicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": []
+    },
+    {
+      "page_index": 3,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 4,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0001"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE\nCORPORATE PROFILES\nA curated snapshot of 5 featured organizations \u2014 2024 edition.\nRamsey-\nRAMS\nWilliamson\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Charlesmouth, OR\nFOUNDED EMPLOYEES\n1971 1,200\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$4,422,000,000.00 Miguel Delacruz www.ramseywilliamson.com\nElliott-\nELLI\nRobertson\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY HEADQUARTERS\nBiotechnology New Christy, ID\nFOUNDED EMPLOYEES\n2018 42,000\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$4,828,000,000.00 Wesley Ward www.elliottrobertson.com",
+      "fragment_ids": [
+        "frag_3_0"
+      ]
+    },
+    {
+      "page_index": 4,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 5,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0001"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Turner\nTURN\nGroup\n\u201cBuilt for what's next.\u201d\nINDUSTRY HEADQUARTERS\nLogistics New Terri, KS\nFOUNDED EMPLOYEES\n2013 15,000\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$3,148,000,000.00 Wendy Anderson www.turnergroup.com\nTaylor\nTAYL\nGroup\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nLogistics Hannahborough, PR\nFOUNDED EMPLOYEES\n1983 85\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$1,559,000,000.00 Paul Maldonado www.taylorgroup.com\nBerg-\nBERG\nHensley\n\u201cPowering the connected world.\u201d\nINDUSTRY HEADQUARTERS\nRenewable Energy Blackburnstad, VI\nFOUNDED EMPLOYEES\n1982 7,800\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$5,037,000,000.00 Denise Nelson www.berghensley.com",
+      "fragment_ids": [
+        "frag_4_0"
+      ]
+    },
+    {
+      "page_index": 5,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 6,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": false,
+      "table_ids": [],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "This brochure is provided for general informational purposes only and does not constitute an offer,\nsolicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": []
+    },
+    {
+      "page_index": 6,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 7,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0002",
+        "table_0003",
+        "table_0004",
+        "table_0005"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE \u2014 FOR RECIPIENT DOCUMENT Corporate Profiles Register\nCORPORATE PROFILES EDITION 2024\nENTRIES 3 organizations\nAnnual register of featured organizations CLASSIFICATION Informational / Non-binding\nREGISTERED ORGANIZATIONS \u2014 PROFILE SUMMARIES\n01 GILBERT AND SONS GILB\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY Semiconductors HEADQUARTERS Adamsville, WI\nFOUNDED 2001 EMPLOYEES 520\nREVENUE $4,254,000,000.00 CHIEF EXEC. James Thomas\nWEBSITE www.gilbertandsons.com\n02 HOWARD GROUP HOWA\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY Aerospace HEADQUARTERS Susanchester, NM\nFOUNDED 1975 EMPLOYEES 240\nREVENUE $6,340,000,000.00 CHIEF EXEC. Laura Salas\nWEBSITE www.howardgroup.com\n03 PROCTOR LLC PROC\n\u201cBuilt for what's next.\u201d\nINDUSTRY Veterinary Care HEADQUARTERS Davilaburgh, KS\nFOUNDED 1992 EMPLOYEES 15,000\nREVENUE $1,188,000,000.00 CHIEF EXEC. Rebecca Barber\nWEBSITE www.proctorllc.com\nThis brochure is provided for general informational purposes only and does not constitute an offer, solicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": [
+        "frag_6_0",
+        "frag_6_1",
+        "frag_6_2",
+        "frag_6_3"
+      ]
+    },
+    {
+      "page_index": 7,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 8,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0005"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "scanned",
+      "scan_transform": null,
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE \u2014 FOR RECIPIENT CORPORATE PROFILES Annual register of featured organizations REGISTERED ORGANIZATIONS \u2014 PROFILE SUMMARIES 01 DOMINGUEZ LTD \"Small detail, big outcomes.\" INDUSTRY Precision Agriculture HEADQUARTERS North John, MD FOUNDED 1992 REVENUE $950,000,000.00 WEBSITE www.dominguezltd.com 02 HUGHES PLC \"Designed around you.\" INDUSTRY Industrial Automation HEADQUARTERS Port Tina, ME FOUNDED 1988 REVENUE $5,576,000,000.00 WEBSITE www.hughesplc.com 03 PATEL, FORD AND GEORGE \"Powering the connected world.\" INDUSTRY Marine Engineering HEADQUARTERS West Christinmouth, SC FOUNDED 1977 REVENUE $3,176,000,000.00 WEBSITE www.patelfordandgeorge.com 04 WEST, WELLS AND VELASQUEZ \"Powering the connected world.\" INDUSTRY Logistics HEADQUARTERS Garicville, PA FOUNDED 1981 EMPLOYEES 15,000 REVENUE $2,510,000,000.00 WEBSITE www.westwellsandvelasq.com This brochure is provided for general informational purposes only and does not constitute an offer, solicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": [
+        "frag_7_0"
+      ]
+    },
+    {
+      "page_index": 8,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 9,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0005"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE\nCORPORATE PROFILES\nA curated snapshot of 5 featured organizations \u2014 2024 edition.\nLane-\nLANE\nReid\n\u201cBuilt for what's next.\u201d\nINDUSTRY HEADQUARTERS\nSemiconductors East Kathleen, ME\nFOUNDED EMPLOYEES\n1972 85\nANNUAL REVENUE CHIEF EXECUTIVE\n$6,305,000,000.00 Nicholas Henry\nWEBSITE\nwww.lanereid.com\nMccarthy-\nMCCA\nBell\n\u201cEngineering tomorrow, today.\u201d\nINDUSTRY HEADQUARTERS\nRenewable Energy Seanmouth, MN\nFOUNDED EMPLOYEES\n2016 15,000\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$2,471,000,000.00 Sarah Wilkins www.mccarthybell.com",
+      "fragment_ids": [
+        "frag_8_0"
+      ]
+    },
+    {
+      "page_index": 9,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 10,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0005"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Ross\nROSS\nLLC\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nCloud Software East Logan, AK\nFOUNDED EMPLOYEES\n2014 42,000\nANNUAL REVENUE CHIEF EXECUTIVE\n$5,800,000,000.00 Matthew Hodges\nWEBSITE\nwww.rossllc.com\nCruz\nCRUZ\nPLC\n\u201cDesigned around you.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Mendozaton, LA\nFOUNDED EMPLOYEES\n1990 7,800\nANNUAL REVENUE CHIEF EXECUTIVE\n$3,664,000,000.00 Madison George\nWEBSITE\nwww.cruzplc.com",
+      "fragment_ids": [
+        "frag_9_0"
+      ]
+    },
+    {
+      "page_index": 10,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 11,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": false,
+      "table_ids": [],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Mccarty, Morrison and\nMCCA\nMartin\n\u201cBuilt for what's next.\u201d\nINDUSTRY HEADQUARTERS\nSpecialty Coffee Lake Lisamouth, VT\nFOUNDED EMPLOYEES\n2019 1,200\nANNUAL REVENUE CHIEF EXECUTIVE\n$1,136,000,000.00 Danny Lara\nWEBSITE\nwww.mccartymorrisonand.com\nThis brochure is provided for general informational purposes only and does not constitute an offer,\nsolicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": []
+    },
+    {
+      "page_index": 11,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 12,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0006"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "scanned",
+      "scan_transform": null,
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE CORPORATE PROFILES A curated snapshot of 5 featured organizations \u2014 2024 edition. Day- Taylor \"Designed around you.\" INDUSTRY Outdoor Apparel FOUNDED 2012 ANNUAL REVENUE $2,132,000,000.00 HEADQUARTERS Williamfurt, AK EMPLOYEES 520 CHIEF EXECUTIVE Kelly Houston WEBSITE www.daytaylor.com Little- Davis \"Built for what's next.\" INDUSTRY Logistics FOUNDED 2012 ANNUAL REVENUE $163,000,000.00 HEADQUARTERS Harrellfurt, ME EMPLOYEES 15,000 CHIEF EXECUTIVE Stephen Green WEBSITE www.littledavis.com",
+      "fragment_ids": [
+        "frag_11_0"
+      ]
+    },
+    {
+      "page_index": 12,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 13,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0006"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "scanned",
+      "scan_transform": null,
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Lynch-Salazar \"From concept to scale.\" Industry Logistics Founded 2005 Headquarters West Tammybury, IA Employees 85 Annual Revenue $2,526,000,000.00 Chief Executive Scott Hodge Jr. Website www.lynchsalazar.com Davis-Humphrey \"Relentlessly practical innovation.\" Industry Biotechnology Founded 1968 Headquarters Lake Roy, MT Employees 15,000 Annual Revenue $2,984,000,000.00 Chief Executive Marissa Brown Website www.davishumphrey.com",
+      "fragment_ids": [
+        "frag_12_0"
+      ]
+    },
+    {
+      "page_index": 13,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 14,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0006"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "scanned",
+      "scan_transform": null,
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Whitney, Vasquez and Craig\n\"Small details, big outcomes.\"\n\nINDUSTRY\nAerospace\n\nFOUNDED\n1989\n\nANNUAL REVENUE\n$1,973,000,000.00\n\nWEBSITE\nwww.whitneyvasquezandc.com\n\nHEADQUARTERS\nMccormickburgh, WV\n\nEMPLOYEES\n85\n\nCHIEF EXECUTIVE\nCatherine Lee\n\nThis brochure is provided for general informational purposes only and does not constitute an offer, solicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": [
+        "frag_13_0"
+      ]
+    },
+    {
+      "page_index": 14,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 15,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0006"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE\nCORPORATE PROFILES\nA curated snapshot of 3 featured organizations \u2014 2024 edition.\nCastaneda, Curry and\nCAST\nPeterson\n\u201cDesigned around you.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Tammyport, DC\nFOUNDED EMPLOYEES\n2011 7,800\nANNUAL REVENUE CHIEF EXECUTIVE\n$4,645,000,000.00 Nicholas Kaiser\nWEBSITE\nwww.castanedacurryandp.com\nMorris-\nMORR\nPittman\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Dunlapshire, ID\nFOUNDED EMPLOYEES\n1987 520\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$3,331,000,000.00 Antonio Johnson www.morrispittman.com",
+      "fragment_ids": [
+        "frag_14_0"
+      ]
+    },
+    {
+      "page_index": 15,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 16,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": false,
+      "table_ids": [],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Raymond, Hunt and\nRAYM\nAyala\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Catherinebury, PW\nFOUNDED EMPLOYEES\n1976 3,400\nANNUAL REVENUE CHIEF EXECUTIVE\n$2,658,000,000.00 Mr. John Shaw\nWEBSITE\nwww.raymondhuntandayal.com\nThis brochure is provided for general informational purposes only and does not constitute an offer,\nsolicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": []
+    },
+    {
+      "page_index": 16,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 17,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0007",
+        "table_0008",
+        "table_0009",
+        "table_0010",
+        "table_0011"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE \u2014 FOR RECIPIENT DOCUMENT Corporate Profiles Register\nCORPORATE PROFILES EDITION 2024\nENTRIES 4 organizations\nAnnual register of featured organizations CLASSIFICATION Informational / Non-binding\nREGISTERED ORGANIZATIONS \u2014 PROFILE SUMMARIES\n01 BUSH AND SONS BUSH\n\u201cFrom concept to scale.\u201d\nINDUSTRY Precision Agriculture HEADQUARTERS Lake Steveville, DE\nFOUNDED 1977 EMPLOYEES 1,200\nREVENUE $15,000,000.00 CHIEF EXEC. Robert Butler\nWEBSITE www.bushandsons.com\n02 VILLA AND SONS VILL\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY Consumer Robotics HEADQUARTERS Riddleport, OR\nFOUNDED 1974 EMPLOYEES 240\nREVENUE $1,993,000,000.00 CHIEF EXEC. Carol Miller\nWEBSITE www.villaandsons.com\n03 BROWN AND SONS BROW\n\u201cFrom concept to scale.\u201d\nINDUSTRY Cybersecurity HEADQUARTERS Melaniemouth, FM\nFOUNDED 1973 EMPLOYEES 520\nREVENUE $1,332,000,000.00 CHIEF EXEC. David Owens\nWEBSITE www.brownandsons.com\n04 FRYE-KIDD FRYE\n\u201cPowering the connected world.\u201d\nINDUSTRY Precision Agriculture HEADQUARTERS Wareton, AL\nFOUNDED 1987 EMPLOYEES 15,000\nREVENUE $1,381,000,000.00 CHIEF EXEC. Shelby Faulkner\nWEBSITE www.fryekidd.com\nThis brochure is provided for general informational purposes only and does not constitute an offer, solicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": [
+        "frag_16_0",
+        "frag_16_1",
+        "frag_16_2",
+        "frag_16_3",
+        "frag_16_4"
+      ]
+    },
+    {
+      "page_index": 17,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 18,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0011"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE\nCORPORATE PROFILES\nA curated snapshot of 4 featured organizations \u2014 2024 edition.\nClark\nCLAR\nInc\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nConsumer Robotics South Michaelville, IL\nFOUNDED EMPLOYEES\n1998 85\nANNUAL REVENUE CHIEF EXECUTIVE\n$551,000,000.00 David Thompson\nWEBSITE\nwww.clarkinc.com\nAllison-\nALLI\nClay\n\u201cFrom concept to scale.\u201d\nINDUSTRY HEADQUARTERS\nSpecialty Coffee Williamstown, NH\nFOUNDED EMPLOYEES\n1984 240\nANNUAL REVENUE CHIEF EXECUTIVE\n$1,752,000,000.00 Anthony Dixon\nWEBSITE\nwww.allisonclay.com",
+      "fragment_ids": [
+        "frag_17_0"
+      ]
+    },
+    {
+      "page_index": 18,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 19,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": false,
+      "table_ids": [],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Moore, Walsh and\nMOOR\nBrown\n\u201cFrom concept to scale.\u201d\nINDUSTRY HEADQUARTERS\nGourmet Pet Food North David, TN\nFOUNDED EMPLOYEES\n1983 520\nANNUAL REVENUE CHIEF EXECUTIVE\n$3,458,000,000.00 Julia Berger\nWEBSITE\nwww.moorewalshandbrown.com\nMoore-\nMOOR\nLopez\n\u201cWhere ideas take flight.\u201d\nINDUSTRY HEADQUARTERS\nCybersecurity North Ryan, FL\nFOUNDED EMPLOYEES\n2001 15,000\nANNUAL REVENUE CHIEF EXECUTIVE\n$398,000,000.00 Brittany Butler\nWEBSITE\nwww.moorelopez.com\nThis brochure is provided for general informational purposes only and does not constitute an offer,\nsolicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": []
+    },
+    {
+      "page_index": 19,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 20,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0012"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE\nCORPORATE PROFILES\nA curated snapshot of 5 featured organizations \u2014 2024 edition.\nLowe-\nLOWE\nFlores\n\u201cPowering the connected world.\u201d\nINDUSTRY HEADQUARTERS\nOutdoor Apparel New Rebecca, MO\nFOUNDED EMPLOYEES\n1989 7,800\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$2,824,000,000.00 Elizabeth Haynes www.loweflores.com\nHarris-\nHARR\nRocha\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY HEADQUARTERS\nLogistics South Gailfurt, AL\nFOUNDED EMPLOYEES\n1996 15,000\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$5,889,000,000.00 Michael Osborn www.harrisrocha.com",
+      "fragment_ids": [
+        "frag_19_0"
+      ]
+    },
+    {
+      "page_index": 20,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 21,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0012"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Bates\nBATE\nPLC\n\u201cEngineering tomorrow, today.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture West Susan, AL\nFOUNDED EMPLOYEES\n2012 3,400\nANNUAL REVENUE CHIEF EXECUTIVE\n$1,661,000,000.00 Jessica Oneill\nWEBSITE\nwww.batesplc.com\nCochran\nCOCH\nPLC\n\u201cDesigned around you.\u201d\nINDUSTRY HEADQUARTERS\nGourmet Pet Food Thorntonton, MP\nFOUNDED EMPLOYEES\n2013 240\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$3,574,000,000.00 Theresa Young www.cochranplc.com",
+      "fragment_ids": [
+        "frag_20_0"
+      ]
+    },
+    {
+      "page_index": 21,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 22,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": false,
+      "table_ids": [],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "digital",
+      "scan_transform": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "Kidd\nKIDD\nGroup\n\u201cDesigned around you.\u201d\nINDUSTRY HEADQUARTERS\nIndustrial Automation Danielberg, MD\nFOUNDED EMPLOYEES\n1968 240\nANNUAL REVENUE CHIEF EXECUTIVE\n$5,713,000,000.00 Deborah Buck\nWEBSITE\nwww.kiddgroup.com\nThis brochure is provided for general informational purposes only and does not constitute an offer,\nsolicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": []
+    },
+    {
+      "page_index": 22,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": false,
+      "page_in_doc": 23,
+      "total_pages_in_doc": 24,
+      "boundary": "middle",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0013"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "scanned",
+      "scan_transform": null,
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE \u2013 FOR RECIPIENT CORPORATE PROFILES Annual register of featured organizations REGISTERED ORGANIZATIONS \u2013 PROFILE SUMMARIES 01 NGUYEN-HERNANDEZ \"From concept to scale.\" INDUSTRY Specialty Coffee FOUNDED 1993 REVENUE $443,000,000.00 WEBSITE www.nguyenhernandez.com HEADQUARTERS Wilsonfurt, LA EMPLOYEES 520 CHIEF EXEC. Christine Clark 02 RIOS-HENSLEY \"Powering the connected world.\" INDUSTRY Biotechnology FOUNDED 1993 REVENUE $6,371,000,000.00 WEBSITE www.rioshensley.com HEADQUARTERS West Eriestown, NJ EMPLOYEES 3,400 CHIEF EXEC. Alexandria Davenport 03 HUFFMAN AND SONS INDUSTRY Consumer Robotics FOUNDED 1978 REVENUE $5,734,000,000.00 WEBSITE www.huffmanandsons.com HEADQUARTERS North Linda, MI EMPLOYEES 15,000 CHIEF EXEC. Nicole Haney 04 AGUILAR LLC \"Engineering tomorrow, today.\" INDUSTRY Biotechnology FOUNDED 1972 REVENUE $1,259,000,000.00 WEBSITE www.aguilarllc.com HEADQUARTERS Petersberg, AK EMPLOYEES 7,500 CHIEF EXEC. Alyssa Browning 05 RAMIREZ GROUP \"Relentlessly practical innovation.\" INDUSTRY Cloud Software FOUNDED 1998 REVENUE $113,000,000.00 WEBSITE www.ramirezgroup.com HEADQUARTERS New Melissa, NY EMPLOYEES 15,000 CHIEF EXEC. Jonathan Bradley 06 RODRIGUEZ LLC \"Engineering tomorrow, today.\" INDUSTRY Biotechnology FOUNDED 1984 REVENUE $1,911,000,000.00 WEBSITE www.rodriguezllc.com HEADQUARTERS South Raymondshire, CT EMPLOYEES 520 CHIEF EXEC. Michelle Ford This brochure is provided for general informational purposes only and does not constitute an offer, solicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": [
+        "frag_22_0"
+      ]
+    },
+    {
+      "page_index": 23,
+      "doc_type": "unknown",
+      "doc_type_label_id": -1,
+      "doc_instance_id": "unknown#1",
+      "section": null,
+      "is_first_page_of_doc": false,
+      "is_last_page_of_doc": true,
+      "page_in_doc": 24,
+      "total_pages_in_doc": 24,
+      "boundary": "end",
+      "width": 612,
+      "height": 792,
+      "has_table": true,
+      "table_ids": [
+        "table_0013"
+      ],
+      "has_chart": false,
+      "chart_ids": [],
+      "render_mode": "scanned",
+      "scan_transform": null,
+      "rotation": 0,
+      "scan_image_size_px": [
+        1275,
+        1650
+      ],
+      "text": "COMPANY BROCHURE \u2014 FOR RECIPIENT CORPORATE PROFILES Annual register of featured organizations REGISTERED ORGANIZATIONS \u2014 PROFILE SUMMARIES DOCUMENT Corporate Profiles Register EDITION 2024 ENTRIES 6 CLASSIFICATION Informational / Non-binding 01 OBRIEN-COLEMAN \"Relentlessly practical innovation.\" INDUSTRY Semiconductors HEADQUARTERS Millerside, SD FOUNDED 1965 EMPLOYEES 15,000 REVENUE $6,368,000,000.00 WEBSITE www.obriencoleman.com 02 BOYD-STANLEY \"Where dreams take flight.\" INDUSTRY Biotechnology HEADQUARTERS Lake Miranda, WV FOUNDED 1989 EMPLOYEES 42,000 REVENUE $2,598,000,000.00 WEBSITE www.boydstanley.com 03 FARMER, GARCIA AND SMITH INDUSTRY Logistics HEADQUARTERS South Rynaport, AZ FOUNDED 1998 EMPLOYEES 15,000 REVENUE $3,714,000,000.00 WEBSITE www.farmergarciasandmi.com 04 MELTON-TOWNSEND \"Designed around you.\" INDUSTRY Renewable Energy HEADQUARTERS Alisnoughur, NH FOUNDED 2008 EMPLOYEES 520 REVENUE $6,190,000.00 WEBSITE www.meltontownsend.com 05 RICE-HERRERA \"Engineering tomorrow, today.\" INDUSTRY Cloud Software HEADQUARTERS Evanstown, NY FOUNDED 2009 EMPLOYEES 240 REVENUE $680,000,000.00 WEBSITE www.riceherrera.com 06 HODGES, THOMAS AND ADAMS \"Built for what\u2019s next.\" INDUSTRY Precision Agriculture HEADQUARTERS Davidstad, MA FOUNDED 1973 EMPLOYEES 42,000 REVENUE $3,531,000,000.00 WEBSITE www.hodgesthomasandad.com This brochure is provided for general informational purposes only and does not constitute an offer, solicitation, or recommendation regarding any security or financial product.",
+      "fragment_ids": [
+        "frag_23_0"
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "table_0000",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 0,
+        "end_page": 1
+      },
+      "header_repeats_each_page": true,
+      "columns": [
+        {
+          "col_idx": 0
+        }
+      ],
+      "row_count_logical": 2,
+      "cells": [
+        {
+          "page_index": 0,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Gutierrez, Kelley and\nGUTI\nMiller\n\u201cFrom concept to scale.\u201d\nINDUSTRY HEADQUARTERS\nGourmet Pet Food Andradeville, AL\nFOUNDED EMPLOYEES\n2003 240\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$2,161,000,000.00 Vanessa Ray www.gutierrezkelleyand.com",
+          "bbox": [
+            57.6,
+            168.86647575000006,
+            554.4,
+            388.08397575
+          ],
+          "bbox_px": [
+            120.0,
+            351.805,
+            1155.0,
+            808.508
+          ]
+        },
+        {
+          "page_index": 0,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Salinas\nSALI\nPLC\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nGourmet Pet Food Lake Robert, AR\nFOUNDED EMPLOYEES\n1981 240\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$128,000,000.00 Christopher Green MD www.salinasplc.com",
+          "bbox": [
+            57.6,
+            388.08397575,
+            554.4,
+            607.30147575
+          ],
+          "bbox_px": [
+            120.0,
+            808.508,
+            1155.0,
+            1265.211
+          ]
+        },
+        {
+          "page_index": 1,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Long\nLONG\nPLC\n\u201cPowering the connected world.\u201d\nINDUSTRY HEADQUARTERS\nBiotechnology Frazierville, AR\nFOUNDED EMPLOYEES\n2019 85\nANNUAL REVENUE CHIEF EXECUTIVE\n$5,057,000,000.00 Julie Ramirez\nWEBSITE\nwww.longplc.com",
+          "bbox": [
+            57.599999999999994,
+            54.0,
+            554.4,
+            310.7325
+          ],
+          "bbox_px": [
+            120.0,
+            112.5,
+            1155.0,
+            647.359
+          ]
+        },
+        {
+          "page_index": 1,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Miller\nMILL\nLLC\n\u201cFrom concept to scale.\u201d\nINDUSTRY HEADQUARTERS\nOutdoor Apparel South Tarachester, WA\nFOUNDED EMPLOYEES\n1994 15,000\nANNUAL REVENUE CHIEF EXECUTIVE\n$456,000,000.00 Shawn Gross\nWEBSITE\nwww.millerllc.com",
+          "bbox": [
+            57.599999999999994,
+            310.7325,
+            554.4,
+            567.465
+          ],
+          "bbox_px": [
+            120.0,
+            647.359,
+            1155.0,
+            1182.219
+          ]
+        }
+      ],
+      "n_fragments": 2,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0001",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 3,
+        "end_page": 4
+      },
+      "header_repeats_each_page": true,
+      "columns": [
+        {
+          "col_idx": 0
+        }
+      ],
+      "row_count_logical": 2,
+      "cells": [
+        {
+          "page_index": 3,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Ramsey-\nRAMS\nWilliamson\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Charlesmouth, OR\nFOUNDED EMPLOYEES\n1971 1,200\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$4,422,000,000.00 Miguel Delacruz www.ramseywilliamson.com",
+          "bbox": [
+            57.6,
+            168.86647575000006,
+            554.4,
+            388.08397575
+          ],
+          "bbox_px": [
+            120.0,
+            351.805,
+            1155.0,
+            808.508
+          ]
+        },
+        {
+          "page_index": 3,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Elliott-\nELLI\nRobertson\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY HEADQUARTERS\nBiotechnology New Christy, ID\nFOUNDED EMPLOYEES\n2018 42,000\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$4,828,000,000.00 Wesley Ward www.elliottrobertson.com",
+          "bbox": [
+            57.6,
+            388.08397575,
+            554.4,
+            607.30147575
+          ],
+          "bbox_px": [
+            120.0,
+            808.508,
+            1155.0,
+            1265.211
+          ]
+        },
+        {
+          "page_index": 4,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Turner\nTURN\nGroup\n\u201cBuilt for what's next.\u201d\nINDUSTRY HEADQUARTERS\nLogistics New Terri, KS\nFOUNDED EMPLOYEES\n2013 15,000\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$3,148,000,000.00 Wendy Anderson www.turnergroup.com",
+          "bbox": [
+            57.599999999999994,
+            54.0,
+            554.4,
+            273.2175
+          ],
+          "bbox_px": [
+            120.0,
+            112.5,
+            1155.0,
+            569.203
+          ]
+        },
+        {
+          "page_index": 4,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Taylor\nTAYL\nGroup\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nLogistics Hannahborough, PR\nFOUNDED EMPLOYEES\n1983 85\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$1,559,000,000.00 Paul Maldonado www.taylorgroup.com",
+          "bbox": [
+            57.599999999999994,
+            273.2175,
+            554.4,
+            492.43500000000006
+          ],
+          "bbox_px": [
+            120.0,
+            569.203,
+            1155.0,
+            1025.906
+          ]
+        }
+      ],
+      "n_fragments": 2,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0002",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 6,
+        "end_page": 6
+      },
+      "header_repeats_each_page": false,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        }
+      ],
+      "row_count_logical": 5,
+      "cells": [
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "COMPANY BROCHURE \u2014 FOR RECIPIENT\nCORPORATE PROFILES\nAnnual register of featured organizations",
+          "bbox": [
+            44.58461538461539,
+            40.85000000000002,
+            363.183,
+            91.12499999999997
+          ],
+          "bbox_px": [
+            92.885,
+            85.104,
+            756.631,
+            189.844
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "DOCUMENT Corporate Profiles Register\nEDITION 2024\nENTRIES 3 organizations\nCLASSIFICATION Informational / Non-binding",
+          "bbox": [
+            363.183,
+            40.85000000000002,
+            567.4666666666667,
+            91.12499999999997
+          ],
+          "bbox_px": [
+            756.631,
+            85.104,
+            1182.222,
+            189.844
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "",
+          "bbox": [
+            567.4666666666667,
+            40.85000000000002,
+            598.05,
+            91.12499999999997
+          ],
+          "bbox_px": [
+            1182.222,
+            85.104,
+            1245.938,
+            189.844
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REGISTERED ORGANIZATIONS \u2014 PROFILE SUMMARIES",
+          "bbox": [
+            44.58461538461539,
+            91.12499999999997,
+            567.4666666666667,
+            105.13125000000002
+          ],
+          "bbox_px": [
+            92.885,
+            189.844,
+            1182.222,
+            219.023
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "01 GILBERT AND SONS GILB\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY Semiconductors HEADQUARTERS Adamsville, WI\nFOUNDED 2001 EMPLOYEES 520\nREVENUE $4,254,000,000.00 CHIEF EXEC. James Thomas\nWEBSITE www.gilbertandsons.com",
+          "bbox": [
+            44.58461538461539,
+            105.13125000000002,
+            567.4666666666667,
+            194.41875000000005
+          ],
+          "bbox_px": [
+            92.885,
+            219.023,
+            1182.222,
+            405.039
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "02 HOWARD GROUP HOWA\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY Aerospace HEADQUARTERS Susanchester, NM\nFOUNDED 1975 EMPLOYEES 240\nREVENUE $6,340,000,000.00 CHIEF EXEC. Laura Salas\nWEBSITE www.howardgroup.com",
+          "bbox": [
+            44.58461538461539,
+            194.41875000000005,
+            567.4666666666667,
+            283.70625
+          ],
+          "bbox_px": [
+            92.885,
+            405.039,
+            1182.222,
+            591.055
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 3,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "03 PROCTOR LLC PROC\n\u201cBuilt for what's next.\u201d\nINDUSTRY Veterinary Care HEADQUARTERS Davilaburgh, KS\nFOUNDED 1992 EMPLOYEES 15,000\nREVENUE $1,188,000,000.00 CHIEF EXEC. Rebecca Barber\nWEBSITE www.proctorllc.com",
+          "bbox": [
+            44.58461538461539,
+            283.70625,
+            567.4666666666667,
+            376.55625
+          ],
+          "bbox_px": [
+            92.885,
+            591.055,
+            1182.222,
+            784.492
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 4,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "This brochure is provided for general informational purposes only and does not constitute an offer, solicitation, or recommendation regarding any security or financial product.",
+          "bbox": [
+            44.58461538461539,
+            376.55625,
+            567.4666666666667,
+            392.77500000000003
+          ],
+          "bbox_px": [
+            92.885,
+            784.492,
+            1182.222,
+            818.281
+          ]
+        }
+      ],
+      "n_fragments": 1,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0003",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 6,
+        "end_page": 6
+      },
+      "header_repeats_each_page": false,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        }
+      ],
+      "row_count_logical": 3,
+      "cells": [
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "INDUSTRY",
+          "bbox": [
+            52.575000000000024,
+            136.03125,
+            133.67099999999996,
+            148.89374999999995
+          ],
+          "bbox_px": [
+            109.531,
+            283.398,
+            278.481,
+            310.195
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Semiconductors",
+          "bbox": [
+            133.67099999999996,
+            136.03125,
+            306.0,
+            148.89374999999995
+          ],
+          "bbox_px": [
+            278.481,
+            283.398,
+            637.5,
+            310.195
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "HEADQUARTERS",
+          "bbox": [
+            306.0,
+            136.03125,
+            387.09599999999983,
+            148.89374999999995
+          ],
+          "bbox_px": [
+            637.5,
+            283.398,
+            806.45,
+            310.195
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Adamsville, WI",
+          "bbox": [
+            387.09599999999983,
+            136.03125,
+            559.425,
+            148.89374999999995
+          ],
+          "bbox_px": [
+            806.45,
+            283.398,
+            1165.469,
+            310.195
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "FOUNDED",
+          "bbox": [
+            52.575000000000024,
+            148.89374999999995,
+            133.67099999999996,
+            161.75625000000002
+          ],
+          "bbox_px": [
+            109.531,
+            310.195,
+            278.481,
+            336.992
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "2001",
+          "bbox": [
+            133.67099999999996,
+            148.89374999999995,
+            306.0,
+            161.75625000000002
+          ],
+          "bbox_px": [
+            278.481,
+            310.195,
+            637.5,
+            336.992
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "EMPLOYEES",
+          "bbox": [
+            306.0,
+            148.89374999999995,
+            387.09599999999983,
+            161.75625000000002
+          ],
+          "bbox_px": [
+            637.5,
+            310.195,
+            806.45,
+            336.992
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "520",
+          "bbox": [
+            387.09599999999983,
+            148.89374999999995,
+            559.425,
+            161.75625000000002
+          ],
+          "bbox_px": [
+            806.45,
+            310.195,
+            1165.469,
+            336.992
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REVENUE",
+          "bbox": [
+            52.575000000000024,
+            161.75625000000002,
+            133.67099999999996,
+            174.61874999999995
+          ],
+          "bbox_px": [
+            109.531,
+            336.992,
+            278.481,
+            363.789
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "$4,254,000,000.00",
+          "bbox": [
+            133.67099999999996,
+            161.75625000000002,
+            306.0,
+            174.61874999999995
+          ],
+          "bbox_px": [
+            278.481,
+            336.992,
+            637.5,
+            363.789
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "CHIEF EXEC.",
+          "bbox": [
+            306.0,
+            161.75625000000002,
+            387.09599999999983,
+            174.61874999999995
+          ],
+          "bbox_px": [
+            637.5,
+            336.992,
+            806.45,
+            363.789
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "James Thomas",
+          "bbox": [
+            387.09599999999983,
+            161.75625000000002,
+            559.425,
+            174.61874999999995
+          ],
+          "bbox_px": [
+            806.45,
+            336.992,
+            1165.469,
+            363.789
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "WEBSITE",
+          "bbox": [
+            52.575000000000024,
+            174.61874999999995,
+            133.67099999999996,
+            187.48125000000005
+          ],
+          "bbox_px": [
+            109.531,
+            363.789,
+            278.481,
+            390.586
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "www.gilbertandsons.com",
+          "bbox": [
+            133.67099999999996,
+            174.61874999999995,
+            559.425,
+            187.48125000000005
+          ],
+          "bbox_px": [
+            278.481,
+            363.789,
+            1165.469,
+            390.586
+          ]
+        }
+      ],
+      "n_fragments": 1,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0004",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 6,
+        "end_page": 6
+      },
+      "header_repeats_each_page": false,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        }
+      ],
+      "row_count_logical": 3,
+      "cells": [
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "INDUSTRY",
+          "bbox": [
+            52.575000000000024,
+            225.50625,
+            133.67099999999996,
+            238.36875000000003
+          ],
+          "bbox_px": [
+            109.531,
+            469.805,
+            278.481,
+            496.602
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Aerospace",
+          "bbox": [
+            133.67099999999996,
+            225.50625,
+            306.0,
+            238.36875000000003
+          ],
+          "bbox_px": [
+            278.481,
+            469.805,
+            637.5,
+            496.602
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "HEADQUARTERS",
+          "bbox": [
+            306.0,
+            225.50625,
+            387.09599999999983,
+            238.36875000000003
+          ],
+          "bbox_px": [
+            637.5,
+            469.805,
+            806.45,
+            496.602
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Susanchester, NM",
+          "bbox": [
+            387.09599999999983,
+            225.50625,
+            559.425,
+            238.36875000000003
+          ],
+          "bbox_px": [
+            806.45,
+            469.805,
+            1165.469,
+            496.602
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "FOUNDED",
+          "bbox": [
+            52.575000000000024,
+            238.36875000000003,
+            133.67099999999996,
+            251.23125000000005
+          ],
+          "bbox_px": [
+            109.531,
+            496.602,
+            278.481,
+            523.398
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "1975",
+          "bbox": [
+            133.67099999999996,
+            238.36875000000003,
+            306.0,
+            251.23125000000005
+          ],
+          "bbox_px": [
+            278.481,
+            496.602,
+            637.5,
+            523.398
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "EMPLOYEES",
+          "bbox": [
+            306.0,
+            238.36875000000003,
+            387.09599999999983,
+            251.23125000000005
+          ],
+          "bbox_px": [
+            637.5,
+            496.602,
+            806.45,
+            523.398
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "240",
+          "bbox": [
+            387.09599999999983,
+            238.36875000000003,
+            559.425,
+            251.23125000000005
+          ],
+          "bbox_px": [
+            806.45,
+            496.602,
+            1165.469,
+            523.398
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REVENUE",
+          "bbox": [
+            52.575000000000024,
+            251.23125000000005,
+            133.67099999999996,
+            264.09375
+          ],
+          "bbox_px": [
+            109.531,
+            523.398,
+            278.481,
+            550.195
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "$6,340,000,000.00",
+          "bbox": [
+            133.67099999999996,
+            251.23125000000005,
+            306.0,
+            264.09375
+          ],
+          "bbox_px": [
+            278.481,
+            523.398,
+            637.5,
+            550.195
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "CHIEF EXEC.",
+          "bbox": [
+            306.0,
+            251.23125000000005,
+            387.09599999999983,
+            264.09375
+          ],
+          "bbox_px": [
+            637.5,
+            523.398,
+            806.45,
+            550.195
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "Laura Salas",
+          "bbox": [
+            387.09599999999983,
+            251.23125000000005,
+            559.425,
+            264.09375
+          ],
+          "bbox_px": [
+            806.45,
+            523.398,
+            1165.469,
+            550.195
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "WEBSITE",
+          "bbox": [
+            52.575000000000024,
+            264.09375,
+            133.67099999999996,
+            276.95624999999995
+          ],
+          "bbox_px": [
+            109.531,
+            550.195,
+            278.481,
+            576.992
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "www.howardgroup.com",
+          "bbox": [
+            133.67099999999996,
+            264.09375,
+            559.425,
+            276.95624999999995
+          ],
+          "bbox_px": [
+            278.481,
+            550.195,
+            1165.469,
+            576.992
+          ]
+        }
+      ],
+      "n_fragments": 1,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0005",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 6,
+        "end_page": 9
+      },
+      "header_repeats_each_page": true,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        }
+      ],
+      "row_count_logical": 9,
+      "cells": [
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "INDUSTRY",
+          "bbox": [
+            52.575000000000024,
+            314.98125000000005,
+            133.67099999999996,
+            327.84375
+          ],
+          "bbox_px": [
+            109.531,
+            656.211,
+            278.481,
+            683.008
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Veterinary Care",
+          "bbox": [
+            133.67099999999996,
+            314.98125000000005,
+            306.0,
+            327.84375
+          ],
+          "bbox_px": [
+            278.481,
+            656.211,
+            637.5,
+            683.008
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "HEADQUARTERS",
+          "bbox": [
+            306.0,
+            314.98125000000005,
+            387.09599999999983,
+            327.84375
+          ],
+          "bbox_px": [
+            637.5,
+            656.211,
+            806.45,
+            683.008
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Davilaburgh, KS",
+          "bbox": [
+            387.09599999999983,
+            314.98125000000005,
+            559.425,
+            327.84375
+          ],
+          "bbox_px": [
+            806.45,
+            656.211,
+            1165.469,
+            683.008
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "FOUNDED",
+          "bbox": [
+            52.575000000000024,
+            327.84375,
+            133.67099999999996,
+            340.70624999999995
+          ],
+          "bbox_px": [
+            109.531,
+            683.008,
+            278.481,
+            709.805
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "1992",
+          "bbox": [
+            133.67099999999996,
+            327.84375,
+            306.0,
+            340.70624999999995
+          ],
+          "bbox_px": [
+            278.481,
+            683.008,
+            637.5,
+            709.805
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "EMPLOYEES",
+          "bbox": [
+            306.0,
+            327.84375,
+            387.09599999999983,
+            340.70624999999995
+          ],
+          "bbox_px": [
+            637.5,
+            683.008,
+            806.45,
+            709.805
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "15,000",
+          "bbox": [
+            387.09599999999983,
+            327.84375,
+            559.425,
+            340.70624999999995
+          ],
+          "bbox_px": [
+            806.45,
+            683.008,
+            1165.469,
+            709.805
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REVENUE",
+          "bbox": [
+            52.575000000000024,
+            340.70624999999995,
+            133.67099999999996,
+            353.56874999999997
+          ],
+          "bbox_px": [
+            109.531,
+            709.805,
+            278.481,
+            736.602
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "$1,188,000,000.00",
+          "bbox": [
+            133.67099999999996,
+            340.70624999999995,
+            306.0,
+            353.56874999999997
+          ],
+          "bbox_px": [
+            278.481,
+            709.805,
+            637.5,
+            736.602
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "CHIEF EXEC.",
+          "bbox": [
+            306.0,
+            340.70624999999995,
+            387.09599999999983,
+            353.56874999999997
+          ],
+          "bbox_px": [
+            637.5,
+            709.805,
+            806.45,
+            736.602
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "Rebecca Barber",
+          "bbox": [
+            387.09599999999983,
+            340.70624999999995,
+            559.425,
+            353.56874999999997
+          ],
+          "bbox_px": [
+            806.45,
+            709.805,
+            1165.469,
+            736.602
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "WEBSITE",
+          "bbox": [
+            52.575000000000024,
+            353.56874999999997,
+            133.67099999999996,
+            366.43125
+          ],
+          "bbox_px": [
+            109.531,
+            736.602,
+            278.481,
+            763.398
+          ]
+        },
+        {
+          "page_index": 6,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "www.proctorllc.com",
+          "bbox": [
+            133.67099999999996,
+            353.56874999999997,
+            559.425,
+            366.43125
+          ],
+          "bbox_px": [
+            278.481,
+            736.602,
+            1165.469,
+            763.398
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Company",
+          "bbox": [
+            0.0,
+            0.0,
+            306.0,
+            158.4
+          ],
+          "bbox_px": [
+            0.0,
+            0.0,
+            637.5,
+            330.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Details",
+          "bbox": [
+            306.0,
+            0.0,
+            612.0,
+            158.4
+          ],
+          "bbox_px": [
+            637.5,
+            0.0,
+            1275.0,
+            330.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": 3,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "DOMINGUEZ LTD",
+          "bbox": [
+            0.0,
+            158.4,
+            306.0,
+            316.8
+          ],
+          "bbox_px": [
+            0.0,
+            330.0,
+            637.5,
+            660.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": 3,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Small detail, big outcomes.\nINDUSTRY: Precision Agriculture\nHEADQUARTERS: North John, MD\nFOUNDED: 1992\nREVENUE: $950,000,000.00\nWEBSITE: www.dominguezltd.com",
+          "bbox": [
+            306.0,
+            158.4,
+            612.0,
+            316.8
+          ],
+          "bbox_px": [
+            637.5,
+            330.0,
+            1275.0,
+            660.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": 4,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "HUGHES PLC",
+          "bbox": [
+            0.0,
+            316.8,
+            306.0,
+            475.2
+          ],
+          "bbox_px": [
+            0.0,
+            660.0,
+            637.5,
+            990.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": 4,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Designed around you.\nINDUSTRY: Industrial Automation\nHEADQUARTERS: Port Tina, ME\nFOUNDED: 1988\nREVENUE: $5,576,000,000.00\nWEBSITE: www.hughesplc.com",
+          "bbox": [
+            306.0,
+            316.8,
+            612.0,
+            475.2
+          ],
+          "bbox_px": [
+            637.5,
+            660.0,
+            1275.0,
+            990.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": 5,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "PATEL, FORD AND GEORGE",
+          "bbox": [
+            0.0,
+            475.2,
+            306.0,
+            633.6
+          ],
+          "bbox_px": [
+            0.0,
+            990.0,
+            637.5,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": 5,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Powering the connected world.\nINDUSTRY: Marine Engineering\nHEADQUARTERS: West Christinmouth, SC\nFOUNDED: 1977\nREVENUE: $3,176,000,000.00\nWEBSITE: www.patelfordandgeorge.com",
+          "bbox": [
+            306.0,
+            475.2,
+            612.0,
+            633.6
+          ],
+          "bbox_px": [
+            637.5,
+            990.0,
+            1275.0,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": 6,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "WEST, WELLS AND VELASQUEZ",
+          "bbox": [
+            0.0,
+            633.6,
+            306.0,
+            792.0
+          ],
+          "bbox_px": [
+            0.0,
+            1320.0,
+            637.5,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 7,
+          "row_idx": 6,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Powering the connected world.\nINDUSTRY: Logistics\nHEADQUARTERS: Garicville, PA\nFOUNDED: 1981\nEMPLOYEES: 15,000\nREVENUE: $2,510,000,000.00\nWEBSITE: www.westwellsandvelasq.com",
+          "bbox": [
+            306.0,
+            633.6,
+            612.0,
+            792.0
+          ],
+          "bbox_px": [
+            637.5,
+            1320.0,
+            1275.0,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 8,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Lane-\nLANE\nReid\n\u201cBuilt for what's next.\u201d\nINDUSTRY HEADQUARTERS\nSemiconductors East Kathleen, ME\nFOUNDED EMPLOYEES\n1972 85\nANNUAL REVENUE CHIEF EXECUTIVE\n$6,305,000,000.00 Nicholas Henry\nWEBSITE\nwww.lanereid.com",
+          "bbox": [
+            57.6,
+            168.86647575000006,
+            554.4,
+            425.59897574999997
+          ],
+          "bbox_px": [
+            120.0,
+            351.805,
+            1155.0,
+            886.665
+          ]
+        },
+        {
+          "page_index": 8,
+          "row_idx": 7,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Mccarthy-\nMCCA\nBell\n\u201cEngineering tomorrow, today.\u201d\nINDUSTRY HEADQUARTERS\nRenewable Energy Seanmouth, MN\nFOUNDED EMPLOYEES\n2016 15,000\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$2,471,000,000.00 Sarah Wilkins www.mccarthybell.com",
+          "bbox": [
+            57.6,
+            425.59897574999997,
+            554.4,
+            644.8164757499999
+          ],
+          "bbox_px": [
+            120.0,
+            886.665,
+            1155.0,
+            1343.368
+          ]
+        },
+        {
+          "page_index": 9,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Ross\nROSS\nLLC\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nCloud Software East Logan, AK\nFOUNDED EMPLOYEES\n2014 42,000\nANNUAL REVENUE CHIEF EXECUTIVE\n$5,800,000,000.00 Matthew Hodges\nWEBSITE\nwww.rossllc.com",
+          "bbox": [
+            57.599999999999994,
+            54.0,
+            554.4,
+            310.7325
+          ],
+          "bbox_px": [
+            120.0,
+            112.5,
+            1155.0,
+            647.359
+          ]
+        },
+        {
+          "page_index": 9,
+          "row_idx": 8,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Cruz\nCRUZ\nPLC\n\u201cDesigned around you.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Mendozaton, LA\nFOUNDED EMPLOYEES\n1990 7,800\nANNUAL REVENUE CHIEF EXECUTIVE\n$3,664,000,000.00 Madison George\nWEBSITE\nwww.cruzplc.com",
+          "bbox": [
+            57.599999999999994,
+            310.7325,
+            554.4,
+            567.465
+          ],
+          "bbox_px": [
+            120.0,
+            647.359,
+            1155.0,
+            1182.219
+          ]
+        }
+      ],
+      "n_fragments": 4,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0006",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 11,
+        "end_page": 14
+      },
+      "header_repeats_each_page": true,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        },
+        {
+          "col_idx": 4
+        },
+        {
+          "col_idx": 5
+        },
+        {
+          "col_idx": 6
+        }
+      ],
+      "row_count_logical": 12,
+      "cells": [
+        {
+          "page_index": 11,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Industry",
+          "bbox": [
+            0.0,
+            79.2,
+            87.429,
+            264.0
+          ],
+          "bbox_px": [
+            0.0,
+            165.0,
+            182.144,
+            550.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Founded",
+          "bbox": [
+            87.429,
+            79.2,
+            174.857,
+            264.0
+          ],
+          "bbox_px": [
+            182.144,
+            165.0,
+            364.285,
+            550.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "Annual Revenue",
+          "bbox": [
+            174.857,
+            79.2,
+            262.286,
+            264.0
+          ],
+          "bbox_px": [
+            364.285,
+            165.0,
+            546.429,
+            550.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Headquarters",
+          "bbox": [
+            262.286,
+            79.2,
+            349.714,
+            264.0
+          ],
+          "bbox_px": [
+            546.429,
+            165.0,
+            728.571,
+            550.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": -1,
+          "col_idx": 4,
+          "is_header": true,
+          "text": "Employees",
+          "bbox": [
+            349.714,
+            79.2,
+            437.143,
+            264.0
+          ],
+          "bbox_px": [
+            728.571,
+            165.0,
+            910.715,
+            550.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": -1,
+          "col_idx": 5,
+          "is_header": true,
+          "text": "Chief Executive",
+          "bbox": [
+            437.143,
+            79.2,
+            524.571,
+            264.0
+          ],
+          "bbox_px": [
+            910.715,
+            165.0,
+            1092.856,
+            550.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": -1,
+          "col_idx": 6,
+          "is_header": true,
+          "text": "Website",
+          "bbox": [
+            524.571,
+            79.2,
+            612.0,
+            264.0
+          ],
+          "bbox_px": [
+            1092.856,
+            165.0,
+            1275.0,
+            550.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Outdoor Apparel",
+          "bbox": [
+            0.0,
+            264.0,
+            87.429,
+            448.8
+          ],
+          "bbox_px": [
+            0.0,
+            550.0,
+            182.144,
+            935.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "2012",
+          "bbox": [
+            87.429,
+            264.0,
+            174.857,
+            448.8
+          ],
+          "bbox_px": [
+            182.144,
+            550.0,
+            364.285,
+            935.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "$2,132,000,000.00",
+          "bbox": [
+            174.857,
+            264.0,
+            262.286,
+            448.8
+          ],
+          "bbox_px": [
+            364.285,
+            550.0,
+            546.429,
+            935.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "Williamfurt, AK",
+          "bbox": [
+            262.286,
+            264.0,
+            349.714,
+            448.8
+          ],
+          "bbox_px": [
+            546.429,
+            550.0,
+            728.571,
+            935.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 0,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "520",
+          "bbox": [
+            349.714,
+            264.0,
+            437.143,
+            448.8
+          ],
+          "bbox_px": [
+            728.571,
+            550.0,
+            910.715,
+            935.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 0,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "Kelly Houston",
+          "bbox": [
+            437.143,
+            264.0,
+            524.571,
+            448.8
+          ],
+          "bbox_px": [
+            910.715,
+            550.0,
+            1092.856,
+            935.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 0,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "www.daytaylor.com",
+          "bbox": [
+            524.571,
+            264.0,
+            612.0,
+            448.8
+          ],
+          "bbox_px": [
+            1092.856,
+            550.0,
+            1275.0,
+            935.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Logistics",
+          "bbox": [
+            0.0,
+            448.8,
+            87.429,
+            633.6
+          ],
+          "bbox_px": [
+            0.0,
+            935.0,
+            182.144,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "2012",
+          "bbox": [
+            87.429,
+            448.8,
+            174.857,
+            633.6
+          ],
+          "bbox_px": [
+            182.144,
+            935.0,
+            364.285,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "$163,000,000.00",
+          "bbox": [
+            174.857,
+            448.8,
+            262.286,
+            633.6
+          ],
+          "bbox_px": [
+            364.285,
+            935.0,
+            546.429,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "Harrellfurt, ME",
+          "bbox": [
+            262.286,
+            448.8,
+            349.714,
+            633.6
+          ],
+          "bbox_px": [
+            546.429,
+            935.0,
+            728.571,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 1,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "15,000",
+          "bbox": [
+            349.714,
+            448.8,
+            437.143,
+            633.6
+          ],
+          "bbox_px": [
+            728.571,
+            935.0,
+            910.715,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 1,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "Stephen Green",
+          "bbox": [
+            437.143,
+            448.8,
+            524.571,
+            633.6
+          ],
+          "bbox_px": [
+            910.715,
+            935.0,
+            1092.856,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 11,
+          "row_idx": 1,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "www.littledavis.com",
+          "bbox": [
+            524.571,
+            448.8,
+            612.0,
+            633.6
+          ],
+          "bbox_px": [
+            1092.856,
+            935.0,
+            1275.0,
+            1320.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Company",
+          "bbox": [
+            0.0,
+            0.0,
+            76.5,
+            264.0
+          ],
+          "bbox_px": [
+            0.0,
+            0.0,
+            159.375,
+            550.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Industry",
+          "bbox": [
+            76.5,
+            0.0,
+            153.0,
+            264.0
+          ],
+          "bbox_px": [
+            159.375,
+            0.0,
+            318.75,
+            550.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "Founded",
+          "bbox": [
+            153.0,
+            0.0,
+            229.5,
+            264.0
+          ],
+          "bbox_px": [
+            318.75,
+            0.0,
+            478.125,
+            550.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Headquarters",
+          "bbox": [
+            229.5,
+            0.0,
+            306.0,
+            264.0
+          ],
+          "bbox_px": [
+            478.125,
+            0.0,
+            637.5,
+            550.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": -1,
+          "col_idx": 4,
+          "is_header": true,
+          "text": "Employees",
+          "bbox": [
+            306.0,
+            0.0,
+            382.5,
+            264.0
+          ],
+          "bbox_px": [
+            637.5,
+            0.0,
+            796.875,
+            550.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": -1,
+          "col_idx": 5,
+          "is_header": true,
+          "text": "Annual Revenue",
+          "bbox": [
+            382.5,
+            0.0,
+            459.0,
+            264.0
+          ],
+          "bbox_px": [
+            796.875,
+            0.0,
+            956.25,
+            550.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": -1,
+          "col_idx": 6,
+          "is_header": true,
+          "text": "Chief Executive",
+          "bbox": [
+            459.0,
+            0.0,
+            535.5,
+            264.0
+          ],
+          "bbox_px": [
+            956.25,
+            0.0,
+            1115.625,
+            550.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": -1,
+          "col_idx": 7,
+          "is_header": true,
+          "text": "Website",
+          "bbox": [
+            535.5,
+            0.0,
+            612.0,
+            264.0
+          ],
+          "bbox_px": [
+            1115.625,
+            0.0,
+            1275.0,
+            550.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Lynch-Salazar",
+          "bbox": [
+            0.0,
+            264.0,
+            76.5,
+            528.0
+          ],
+          "bbox_px": [
+            0.0,
+            550.0,
+            159.375,
+            1100.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Logistics",
+          "bbox": [
+            76.5,
+            264.0,
+            153.0,
+            528.0
+          ],
+          "bbox_px": [
+            159.375,
+            550.0,
+            318.75,
+            1100.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 2,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "2005",
+          "bbox": [
+            153.0,
+            264.0,
+            229.5,
+            528.0
+          ],
+          "bbox_px": [
+            318.75,
+            550.0,
+            478.125,
+            1100.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 2,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "West Tammybury, IA",
+          "bbox": [
+            229.5,
+            264.0,
+            306.0,
+            528.0
+          ],
+          "bbox_px": [
+            478.125,
+            550.0,
+            637.5,
+            1100.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 2,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "85",
+          "bbox": [
+            306.0,
+            264.0,
+            382.5,
+            528.0
+          ],
+          "bbox_px": [
+            637.5,
+            550.0,
+            796.875,
+            1100.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 2,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "$2,526,000,000.00",
+          "bbox": [
+            382.5,
+            264.0,
+            459.0,
+            528.0
+          ],
+          "bbox_px": [
+            796.875,
+            550.0,
+            956.25,
+            1100.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 2,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "Scott Hodge Jr.",
+          "bbox": [
+            459.0,
+            264.0,
+            535.5,
+            528.0
+          ],
+          "bbox_px": [
+            956.25,
+            550.0,
+            1115.625,
+            1100.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 2,
+          "col_idx": 7,
+          "is_header": false,
+          "text": "www.lynchsalazar.com",
+          "bbox": [
+            535.5,
+            264.0,
+            612.0,
+            528.0
+          ],
+          "bbox_px": [
+            1115.625,
+            550.0,
+            1275.0,
+            1100.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 3,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Davis-Humphrey",
+          "bbox": [
+            0.0,
+            528.0,
+            76.5,
+            792.0
+          ],
+          "bbox_px": [
+            0.0,
+            1100.0,
+            159.375,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 3,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Biotechnology",
+          "bbox": [
+            76.5,
+            528.0,
+            153.0,
+            792.0
+          ],
+          "bbox_px": [
+            159.375,
+            1100.0,
+            318.75,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 3,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "1968",
+          "bbox": [
+            153.0,
+            528.0,
+            229.5,
+            792.0
+          ],
+          "bbox_px": [
+            318.75,
+            1100.0,
+            478.125,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 3,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "Lake Roy, MT",
+          "bbox": [
+            229.5,
+            528.0,
+            306.0,
+            792.0
+          ],
+          "bbox_px": [
+            478.125,
+            1100.0,
+            637.5,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 3,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "15,000",
+          "bbox": [
+            306.0,
+            528.0,
+            382.5,
+            792.0
+          ],
+          "bbox_px": [
+            637.5,
+            1100.0,
+            796.875,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 3,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "$2,984,000,000.00",
+          "bbox": [
+            382.5,
+            528.0,
+            459.0,
+            792.0
+          ],
+          "bbox_px": [
+            796.875,
+            1100.0,
+            956.25,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 3,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "Marissa Brown",
+          "bbox": [
+            459.0,
+            528.0,
+            535.5,
+            792.0
+          ],
+          "bbox_px": [
+            956.25,
+            1100.0,
+            1115.625,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 12,
+          "row_idx": 3,
+          "col_idx": 7,
+          "is_header": false,
+          "text": "www.davishumphrey.com",
+          "bbox": [
+            535.5,
+            528.0,
+            612.0,
+            792.0
+          ],
+          "bbox_px": [
+            1115.625,
+            1100.0,
+            1275.0,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Attribute",
+          "bbox": [
+            61.2,
+            79.2,
+            306.0,
+            128.7
+          ],
+          "bbox_px": [
+            127.5,
+            165.0,
+            637.5,
+            268.125
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Details",
+          "bbox": [
+            306.0,
+            79.2,
+            550.8,
+            128.7
+          ],
+          "bbox_px": [
+            637.5,
+            165.0,
+            1147.5,
+            268.125
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 4,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Industry",
+          "bbox": [
+            61.2,
+            128.7,
+            306.0,
+            178.2
+          ],
+          "bbox_px": [
+            127.5,
+            268.125,
+            637.5,
+            371.25
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 4,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Aerospace",
+          "bbox": [
+            306.0,
+            128.7,
+            550.8,
+            178.2
+          ],
+          "bbox_px": [
+            637.5,
+            268.125,
+            1147.5,
+            371.25
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 5,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Founded",
+          "bbox": [
+            61.2,
+            178.2,
+            306.0,
+            227.7
+          ],
+          "bbox_px": [
+            127.5,
+            371.25,
+            637.5,
+            474.375
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 5,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "1989",
+          "bbox": [
+            306.0,
+            178.2,
+            550.8,
+            227.7
+          ],
+          "bbox_px": [
+            637.5,
+            371.25,
+            1147.5,
+            474.375
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 6,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Annual Revenue",
+          "bbox": [
+            61.2,
+            227.7,
+            306.0,
+            277.2
+          ],
+          "bbox_px": [
+            127.5,
+            474.375,
+            637.5,
+            577.5
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 6,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "$1,973,000,000.00",
+          "bbox": [
+            306.0,
+            227.7,
+            550.8,
+            277.2
+          ],
+          "bbox_px": [
+            637.5,
+            474.375,
+            1147.5,
+            577.5
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 7,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Website",
+          "bbox": [
+            61.2,
+            277.2,
+            306.0,
+            326.7
+          ],
+          "bbox_px": [
+            127.5,
+            577.5,
+            637.5,
+            680.625
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 7,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "www.whitneyvasquezandc.com",
+          "bbox": [
+            306.0,
+            277.2,
+            550.8,
+            326.7
+          ],
+          "bbox_px": [
+            637.5,
+            577.5,
+            1147.5,
+            680.625
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 8,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Headquarters",
+          "bbox": [
+            61.2,
+            326.7,
+            306.0,
+            376.2
+          ],
+          "bbox_px": [
+            127.5,
+            680.625,
+            637.5,
+            783.75
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 8,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Mccormickburgh, WV",
+          "bbox": [
+            306.0,
+            326.7,
+            550.8,
+            376.2
+          ],
+          "bbox_px": [
+            637.5,
+            680.625,
+            1147.5,
+            783.75
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 9,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Employees",
+          "bbox": [
+            61.2,
+            376.2,
+            306.0,
+            425.7
+          ],
+          "bbox_px": [
+            127.5,
+            783.75,
+            637.5,
+            886.875
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 9,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "85",
+          "bbox": [
+            306.0,
+            376.2,
+            550.8,
+            425.7
+          ],
+          "bbox_px": [
+            637.5,
+            783.75,
+            1147.5,
+            886.875
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 10,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Chief Executive",
+          "bbox": [
+            61.2,
+            425.7,
+            306.0,
+            475.2
+          ],
+          "bbox_px": [
+            127.5,
+            886.875,
+            637.5,
+            990.0
+          ]
+        },
+        {
+          "page_index": 13,
+          "row_idx": 10,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Catherine Lee",
+          "bbox": [
+            306.0,
+            425.7,
+            550.8,
+            475.2
+          ],
+          "bbox_px": [
+            637.5,
+            886.875,
+            1147.5,
+            990.0
+          ]
+        },
+        {
+          "page_index": 14,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Castaneda, Curry and\nCAST\nPeterson\n\u201cDesigned around you.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Tammyport, DC\nFOUNDED EMPLOYEES\n2011 7,800\nANNUAL REVENUE CHIEF EXECUTIVE\n$4,645,000,000.00 Nicholas Kaiser\nWEBSITE\nwww.castanedacurryandp.com",
+          "bbox": [
+            57.6,
+            168.86647575000006,
+            554.4,
+            425.59897574999997
+          ],
+          "bbox_px": [
+            120.0,
+            351.805,
+            1155.0,
+            886.665
+          ]
+        },
+        {
+          "page_index": 14,
+          "row_idx": 11,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Morris-\nMORR\nPittman\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture Dunlapshire, ID\nFOUNDED EMPLOYEES\n1987 520\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$3,331,000,000.00 Antonio Johnson www.morrispittman.com",
+          "bbox": [
+            57.6,
+            425.59897574999997,
+            554.4,
+            644.8164757499999
+          ],
+          "bbox_px": [
+            120.0,
+            886.665,
+            1155.0,
+            1343.368
+          ]
+        }
+      ],
+      "n_fragments": 4,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0007",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 16,
+        "end_page": 16
+      },
+      "header_repeats_each_page": false,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        }
+      ],
+      "row_count_logical": 6,
+      "cells": [
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "COMPANY BROCHURE \u2014 FOR RECIPIENT\nCORPORATE PROFILES\nAnnual register of featured organizations",
+          "bbox": [
+            44.60000000000001,
+            40.85000000000002,
+            363.183,
+            91.12499999999997
+          ],
+          "bbox_px": [
+            92.917,
+            85.104,
+            756.631,
+            189.844
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "DOCUMENT Corporate Profiles Register\nEDITION 2024\nENTRIES 4 organizations\nCLASSIFICATION Informational / Non-binding",
+          "bbox": [
+            363.183,
+            40.85000000000002,
+            567.4363636363637,
+            91.12499999999997
+          ],
+          "bbox_px": [
+            756.631,
+            85.104,
+            1182.159,
+            189.844
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "",
+          "bbox": [
+            567.4363636363637,
+            40.85000000000002,
+            598.05,
+            91.12499999999997
+          ],
+          "bbox_px": [
+            1182.159,
+            85.104,
+            1245.938,
+            189.844
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REGISTERED ORGANIZATIONS \u2014 PROFILE SUMMARIES",
+          "bbox": [
+            44.60000000000001,
+            91.12499999999997,
+            567.4363636363637,
+            105.13125000000002
+          ],
+          "bbox_px": [
+            92.917,
+            189.844,
+            1182.159,
+            219.023
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "01 BUSH AND SONS BUSH\n\u201cFrom concept to scale.\u201d\nINDUSTRY Precision Agriculture HEADQUARTERS Lake Steveville, DE\nFOUNDED 1977 EMPLOYEES 1,200\nREVENUE $15,000,000.00 CHIEF EXEC. Robert Butler\nWEBSITE www.bushandsons.com",
+          "bbox": [
+            44.60000000000001,
+            105.13125000000002,
+            567.4363636363637,
+            194.41875000000005
+          ],
+          "bbox_px": [
+            92.917,
+            219.023,
+            1182.159,
+            405.039
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "02 VILLA AND SONS VILL\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY Consumer Robotics HEADQUARTERS Riddleport, OR\nFOUNDED 1974 EMPLOYEES 240\nREVENUE $1,993,000,000.00 CHIEF EXEC. Carol Miller\nWEBSITE www.villaandsons.com",
+          "bbox": [
+            44.60000000000001,
+            194.41875000000005,
+            567.4363636363637,
+            283.89374999999995
+          ],
+          "bbox_px": [
+            92.917,
+            405.039,
+            1182.159,
+            591.445
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 3,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "03 BROWN AND SONS BROW\n\u201cFrom concept to scale.\u201d\nINDUSTRY Cybersecurity HEADQUARTERS Melaniemouth, FM\nFOUNDED 1973 EMPLOYEES 520\nREVENUE $1,332,000,000.00 CHIEF EXEC. David Owens\nWEBSITE www.brownandsons.com",
+          "bbox": [
+            44.60000000000001,
+            283.89374999999995,
+            567.4363636363637,
+            373.18125
+          ],
+          "bbox_px": [
+            92.917,
+            591.445,
+            1182.159,
+            777.461
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 4,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "04 FRYE-KIDD FRYE\n\u201cPowering the connected world.\u201d\nINDUSTRY Precision Agriculture HEADQUARTERS Wareton, AL\nFOUNDED 1987 EMPLOYEES 15,000\nREVENUE $1,381,000,000.00 CHIEF EXEC. Shelby Faulkner\nWEBSITE www.fryekidd.com",
+          "bbox": [
+            44.60000000000001,
+            373.18125,
+            567.4363636363637,
+            466.03125
+          ],
+          "bbox_px": [
+            92.917,
+            777.461,
+            1182.159,
+            970.898
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 5,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "This brochure is provided for general informational purposes only and does not constitute an offer, solicitation, or recommendation regarding any security or financial product.",
+          "bbox": [
+            44.60000000000001,
+            466.03125,
+            567.4363636363637,
+            482.25
+          ],
+          "bbox_px": [
+            92.917,
+            970.898,
+            1182.159,
+            1004.688
+          ]
+        }
+      ],
+      "n_fragments": 1,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0008",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 16,
+        "end_page": 16
+      },
+      "header_repeats_each_page": false,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        }
+      ],
+      "row_count_logical": 3,
+      "cells": [
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "INDUSTRY",
+          "bbox": [
+            52.57500000000003,
+            136.03125,
+            133.67099999999994,
+            148.89374999999995
+          ],
+          "bbox_px": [
+            109.531,
+            283.398,
+            278.481,
+            310.195
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Precision Agriculture",
+          "bbox": [
+            133.67099999999994,
+            136.03125,
+            306.0,
+            148.89374999999995
+          ],
+          "bbox_px": [
+            278.481,
+            283.398,
+            637.5,
+            310.195
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "HEADQUARTERS",
+          "bbox": [
+            306.0,
+            136.03125,
+            387.0959999999998,
+            148.89374999999995
+          ],
+          "bbox_px": [
+            637.5,
+            283.398,
+            806.45,
+            310.195
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Lake Steveville, DE",
+          "bbox": [
+            387.0959999999998,
+            136.03125,
+            559.4249999374998,
+            148.89374999999995
+          ],
+          "bbox_px": [
+            806.45,
+            283.398,
+            1165.469,
+            310.195
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "FOUNDED",
+          "bbox": [
+            52.57500000000003,
+            148.89374999999995,
+            133.67099999999994,
+            161.75625000000002
+          ],
+          "bbox_px": [
+            109.531,
+            310.195,
+            278.481,
+            336.992
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "1977",
+          "bbox": [
+            133.67099999999994,
+            148.89374999999995,
+            306.0,
+            161.75625000000002
+          ],
+          "bbox_px": [
+            278.481,
+            310.195,
+            637.5,
+            336.992
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "EMPLOYEES",
+          "bbox": [
+            306.0,
+            148.89374999999995,
+            387.0959999999998,
+            161.75625000000002
+          ],
+          "bbox_px": [
+            637.5,
+            310.195,
+            806.45,
+            336.992
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "1,200",
+          "bbox": [
+            387.0959999999998,
+            148.89374999999995,
+            559.4249999374998,
+            161.75625000000002
+          ],
+          "bbox_px": [
+            806.45,
+            310.195,
+            1165.469,
+            336.992
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REVENUE",
+          "bbox": [
+            52.57500000000003,
+            161.75625000000002,
+            133.67099999999994,
+            174.61874999999995
+          ],
+          "bbox_px": [
+            109.531,
+            336.992,
+            278.481,
+            363.789
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "$15,000,000.00",
+          "bbox": [
+            133.67099999999994,
+            161.75625000000002,
+            306.0,
+            174.61874999999995
+          ],
+          "bbox_px": [
+            278.481,
+            336.992,
+            637.5,
+            363.789
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "CHIEF EXEC.",
+          "bbox": [
+            306.0,
+            161.75625000000002,
+            387.0959999999998,
+            174.61874999999995
+          ],
+          "bbox_px": [
+            637.5,
+            336.992,
+            806.45,
+            363.789
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "Robert Butler",
+          "bbox": [
+            387.0959999999998,
+            161.75625000000002,
+            559.4249999374998,
+            174.61874999999995
+          ],
+          "bbox_px": [
+            806.45,
+            336.992,
+            1165.469,
+            363.789
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "WEBSITE",
+          "bbox": [
+            52.57500000000003,
+            174.61874999999995,
+            133.67099999999994,
+            187.48125000000005
+          ],
+          "bbox_px": [
+            109.531,
+            363.789,
+            278.481,
+            390.586
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "www.bushandsons.com",
+          "bbox": [
+            133.67099999999994,
+            174.61874999999995,
+            559.4249999374998,
+            187.48125000000005
+          ],
+          "bbox_px": [
+            278.481,
+            363.789,
+            1165.469,
+            390.586
+          ]
+        }
+      ],
+      "n_fragments": 1,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0009",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 16,
+        "end_page": 16
+      },
+      "header_repeats_each_page": false,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        }
+      ],
+      "row_count_logical": 3,
+      "cells": [
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "INDUSTRY",
+          "bbox": [
+            52.57500000000003,
+            225.50625,
+            133.67099999999994,
+            238.36875000000003
+          ],
+          "bbox_px": [
+            109.531,
+            469.805,
+            278.481,
+            496.602
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Consumer Robotics",
+          "bbox": [
+            133.67099999999994,
+            225.50625,
+            306.0,
+            238.36875000000003
+          ],
+          "bbox_px": [
+            278.481,
+            469.805,
+            637.5,
+            496.602
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "HEADQUARTERS",
+          "bbox": [
+            306.0,
+            225.50625,
+            387.0959999999998,
+            238.36875000000003
+          ],
+          "bbox_px": [
+            637.5,
+            469.805,
+            806.45,
+            496.602
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Riddleport, OR",
+          "bbox": [
+            387.0959999999998,
+            225.50625,
+            559.4249999374998,
+            238.36875000000003
+          ],
+          "bbox_px": [
+            806.45,
+            469.805,
+            1165.469,
+            496.602
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "FOUNDED",
+          "bbox": [
+            52.57500000000003,
+            238.36875000000003,
+            133.67099999999994,
+            251.23125000000005
+          ],
+          "bbox_px": [
+            109.531,
+            496.602,
+            278.481,
+            523.398
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "1974",
+          "bbox": [
+            133.67099999999994,
+            238.36875000000003,
+            306.0,
+            251.23125000000005
+          ],
+          "bbox_px": [
+            278.481,
+            496.602,
+            637.5,
+            523.398
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "EMPLOYEES",
+          "bbox": [
+            306.0,
+            238.36875000000003,
+            387.0959999999998,
+            251.23125000000005
+          ],
+          "bbox_px": [
+            637.5,
+            496.602,
+            806.45,
+            523.398
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "240",
+          "bbox": [
+            387.0959999999998,
+            238.36875000000003,
+            559.4249999374998,
+            251.23125000000005
+          ],
+          "bbox_px": [
+            806.45,
+            496.602,
+            1165.469,
+            523.398
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REVENUE",
+          "bbox": [
+            52.57500000000003,
+            251.23125000000005,
+            133.67099999999994,
+            264.09375
+          ],
+          "bbox_px": [
+            109.531,
+            523.398,
+            278.481,
+            550.195
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "$1,993,000,000.00",
+          "bbox": [
+            133.67099999999994,
+            251.23125000000005,
+            306.0,
+            264.09375
+          ],
+          "bbox_px": [
+            278.481,
+            523.398,
+            637.5,
+            550.195
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "CHIEF EXEC.",
+          "bbox": [
+            306.0,
+            251.23125000000005,
+            387.0959999999998,
+            264.09375
+          ],
+          "bbox_px": [
+            637.5,
+            523.398,
+            806.45,
+            550.195
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "Carol Miller",
+          "bbox": [
+            387.0959999999998,
+            251.23125000000005,
+            559.4249999374998,
+            264.09375
+          ],
+          "bbox_px": [
+            806.45,
+            523.398,
+            1165.469,
+            550.195
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "WEBSITE",
+          "bbox": [
+            52.57500000000003,
+            264.09375,
+            133.67099999999994,
+            276.95624999999995
+          ],
+          "bbox_px": [
+            109.531,
+            550.195,
+            278.481,
+            576.992
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "www.villaandsons.com",
+          "bbox": [
+            133.67099999999994,
+            264.09375,
+            559.4249999374998,
+            276.95624999999995
+          ],
+          "bbox_px": [
+            278.481,
+            550.195,
+            1165.469,
+            576.992
+          ]
+        }
+      ],
+      "n_fragments": 1,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0010",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 16,
+        "end_page": 16
+      },
+      "header_repeats_each_page": false,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        }
+      ],
+      "row_count_logical": 3,
+      "cells": [
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "INDUSTRY",
+          "bbox": [
+            52.57500000000003,
+            314.98125000000005,
+            133.67099999999994,
+            327.84375
+          ],
+          "bbox_px": [
+            109.531,
+            656.211,
+            278.481,
+            683.008
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Cybersecurity",
+          "bbox": [
+            133.67099999999994,
+            314.98125000000005,
+            306.0,
+            327.84375
+          ],
+          "bbox_px": [
+            278.481,
+            656.211,
+            637.5,
+            683.008
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "HEADQUARTERS",
+          "bbox": [
+            306.0,
+            314.98125000000005,
+            387.0959999999998,
+            327.84375
+          ],
+          "bbox_px": [
+            637.5,
+            656.211,
+            806.45,
+            683.008
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Melaniemouth, FM",
+          "bbox": [
+            387.0959999999998,
+            314.98125000000005,
+            559.4249999374998,
+            327.84375
+          ],
+          "bbox_px": [
+            806.45,
+            656.211,
+            1165.469,
+            683.008
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "FOUNDED",
+          "bbox": [
+            52.57500000000003,
+            327.84375,
+            133.67099999999994,
+            340.70624999999995
+          ],
+          "bbox_px": [
+            109.531,
+            683.008,
+            278.481,
+            709.805
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "1973",
+          "bbox": [
+            133.67099999999994,
+            327.84375,
+            306.0,
+            340.70624999999995
+          ],
+          "bbox_px": [
+            278.481,
+            683.008,
+            637.5,
+            709.805
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "EMPLOYEES",
+          "bbox": [
+            306.0,
+            327.84375,
+            387.0959999999998,
+            340.70624999999995
+          ],
+          "bbox_px": [
+            637.5,
+            683.008,
+            806.45,
+            709.805
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "520",
+          "bbox": [
+            387.0959999999998,
+            327.84375,
+            559.4249999374998,
+            340.70624999999995
+          ],
+          "bbox_px": [
+            806.45,
+            683.008,
+            1165.469,
+            709.805
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REVENUE",
+          "bbox": [
+            52.57500000000003,
+            340.70624999999995,
+            133.67099999999994,
+            353.56874999999997
+          ],
+          "bbox_px": [
+            109.531,
+            709.805,
+            278.481,
+            736.602
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "$1,332,000,000.00",
+          "bbox": [
+            133.67099999999994,
+            340.70624999999995,
+            306.0,
+            353.56874999999997
+          ],
+          "bbox_px": [
+            278.481,
+            709.805,
+            637.5,
+            736.602
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "CHIEF EXEC.",
+          "bbox": [
+            306.0,
+            340.70624999999995,
+            387.0959999999998,
+            353.56874999999997
+          ],
+          "bbox_px": [
+            637.5,
+            709.805,
+            806.45,
+            736.602
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "David Owens",
+          "bbox": [
+            387.0959999999998,
+            340.70624999999995,
+            559.4249999374998,
+            353.56874999999997
+          ],
+          "bbox_px": [
+            806.45,
+            709.805,
+            1165.469,
+            736.602
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "WEBSITE",
+          "bbox": [
+            52.57500000000003,
+            353.56874999999997,
+            133.67099999999994,
+            366.43125
+          ],
+          "bbox_px": [
+            109.531,
+            736.602,
+            278.481,
+            763.398
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "www.brownandsons.com",
+          "bbox": [
+            133.67099999999994,
+            353.56874999999997,
+            559.4249999374998,
+            366.43125
+          ],
+          "bbox_px": [
+            278.481,
+            736.602,
+            1165.469,
+            763.398
+          ]
+        }
+      ],
+      "n_fragments": 1,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0011",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 16,
+        "end_page": 17
+      },
+      "header_repeats_each_page": true,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        }
+      ],
+      "row_count_logical": 4,
+      "cells": [
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "INDUSTRY",
+          "bbox": [
+            52.57500000000003,
+            404.45624999999995,
+            133.67099999999994,
+            417.31874999999997
+          ],
+          "bbox_px": [
+            109.531,
+            842.617,
+            278.481,
+            869.414
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Precision Agriculture",
+          "bbox": [
+            133.67099999999994,
+            404.45624999999995,
+            306.0,
+            417.31874999999997
+          ],
+          "bbox_px": [
+            278.481,
+            842.617,
+            637.5,
+            869.414
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "HEADQUARTERS",
+          "bbox": [
+            306.0,
+            404.45624999999995,
+            387.0959999999998,
+            417.31874999999997
+          ],
+          "bbox_px": [
+            637.5,
+            842.617,
+            806.45,
+            869.414
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Wareton, AL",
+          "bbox": [
+            387.0959999999998,
+            404.45624999999995,
+            559.4249999374998,
+            417.31874999999997
+          ],
+          "bbox_px": [
+            806.45,
+            842.617,
+            1165.469,
+            869.414
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "FOUNDED",
+          "bbox": [
+            52.57500000000003,
+            417.31874999999997,
+            133.67099999999994,
+            430.18125000000003
+          ],
+          "bbox_px": [
+            109.531,
+            869.414,
+            278.481,
+            896.211
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "1987",
+          "bbox": [
+            133.67099999999994,
+            417.31874999999997,
+            306.0,
+            430.18125000000003
+          ],
+          "bbox_px": [
+            278.481,
+            869.414,
+            637.5,
+            896.211
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "EMPLOYEES",
+          "bbox": [
+            306.0,
+            417.31874999999997,
+            387.0959999999998,
+            430.18125000000003
+          ],
+          "bbox_px": [
+            637.5,
+            869.414,
+            806.45,
+            896.211
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "15,000",
+          "bbox": [
+            387.0959999999998,
+            417.31874999999997,
+            559.4249999374998,
+            430.18125000000003
+          ],
+          "bbox_px": [
+            806.45,
+            869.414,
+            1165.469,
+            896.211
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "REVENUE",
+          "bbox": [
+            52.57500000000003,
+            430.18125000000003,
+            133.67099999999994,
+            443.04374999999993
+          ],
+          "bbox_px": [
+            109.531,
+            896.211,
+            278.481,
+            923.008
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "$1,381,000,000.00",
+          "bbox": [
+            133.67099999999994,
+            430.18125000000003,
+            306.0,
+            443.04374999999993
+          ],
+          "bbox_px": [
+            278.481,
+            896.211,
+            637.5,
+            923.008
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "CHIEF EXEC.",
+          "bbox": [
+            306.0,
+            430.18125000000003,
+            387.0959999999998,
+            443.04374999999993
+          ],
+          "bbox_px": [
+            637.5,
+            896.211,
+            806.45,
+            923.008
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "Shelby Faulkner",
+          "bbox": [
+            387.0959999999998,
+            430.18125000000003,
+            559.4249999374998,
+            443.04374999999993
+          ],
+          "bbox_px": [
+            806.45,
+            896.211,
+            1165.469,
+            923.008
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "WEBSITE",
+          "bbox": [
+            52.57500000000003,
+            443.04374999999993,
+            133.67099999999994,
+            455.90625
+          ],
+          "bbox_px": [
+            109.531,
+            923.008,
+            278.481,
+            949.805
+          ]
+        },
+        {
+          "page_index": 16,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "www.fryekidd.com",
+          "bbox": [
+            133.67099999999994,
+            443.04374999999993,
+            559.4249999374998,
+            455.90625
+          ],
+          "bbox_px": [
+            278.481,
+            923.008,
+            1165.469,
+            949.805
+          ]
+        },
+        {
+          "page_index": 17,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Clark\nCLAR\nInc\n\u201cRelentlessly practical innovation.\u201d\nINDUSTRY HEADQUARTERS\nConsumer Robotics South Michaelville, IL\nFOUNDED EMPLOYEES\n1998 85\nANNUAL REVENUE CHIEF EXECUTIVE\n$551,000,000.00 David Thompson\nWEBSITE\nwww.clarkinc.com",
+          "bbox": [
+            57.6,
+            168.86647575000006,
+            554.4,
+            425.59897574999997
+          ],
+          "bbox_px": [
+            120.0,
+            351.805,
+            1155.0,
+            886.665
+          ]
+        },
+        {
+          "page_index": 17,
+          "row_idx": 3,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Allison-\nALLI\nClay\n\u201cFrom concept to scale.\u201d\nINDUSTRY HEADQUARTERS\nSpecialty Coffee Williamstown, NH\nFOUNDED EMPLOYEES\n1984 240\nANNUAL REVENUE CHIEF EXECUTIVE\n$1,752,000,000.00 Anthony Dixon\nWEBSITE\nwww.allisonclay.com",
+          "bbox": [
+            57.6,
+            425.59897574999997,
+            554.4,
+            682.33147575
+          ],
+          "bbox_px": [
+            120.0,
+            886.665,
+            1155.0,
+            1421.524
+          ]
+        }
+      ],
+      "n_fragments": 2,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0012",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 19,
+        "end_page": 20
+      },
+      "header_repeats_each_page": true,
+      "columns": [
+        {
+          "col_idx": 0
+        }
+      ],
+      "row_count_logical": 2,
+      "cells": [
+        {
+          "page_index": 19,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Lowe-\nLOWE\nFlores\n\u201cPowering the connected world.\u201d\nINDUSTRY HEADQUARTERS\nOutdoor Apparel New Rebecca, MO\nFOUNDED EMPLOYEES\n1989 7,800\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$2,824,000,000.00 Elizabeth Haynes www.loweflores.com",
+          "bbox": [
+            57.6,
+            168.86647575000006,
+            554.4,
+            388.08397575
+          ],
+          "bbox_px": [
+            120.0,
+            351.805,
+            1155.0,
+            808.508
+          ]
+        },
+        {
+          "page_index": 19,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Harris-\nHARR\nRocha\n\u201cSmall details, big outcomes.\u201d\nINDUSTRY HEADQUARTERS\nLogistics South Gailfurt, AL\nFOUNDED EMPLOYEES\n1996 15,000\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$5,889,000,000.00 Michael Osborn www.harrisrocha.com",
+          "bbox": [
+            57.6,
+            388.08397575,
+            554.4,
+            607.30147575
+          ],
+          "bbox_px": [
+            120.0,
+            808.508,
+            1155.0,
+            1265.211
+          ]
+        },
+        {
+          "page_index": 20,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Bates\nBATE\nPLC\n\u201cEngineering tomorrow, today.\u201d\nINDUSTRY HEADQUARTERS\nPrecision Agriculture West Susan, AL\nFOUNDED EMPLOYEES\n2012 3,400\nANNUAL REVENUE CHIEF EXECUTIVE\n$1,661,000,000.00 Jessica Oneill\nWEBSITE\nwww.batesplc.com",
+          "bbox": [
+            57.599999999999994,
+            54.0,
+            554.4,
+            310.7325
+          ],
+          "bbox_px": [
+            120.0,
+            112.5,
+            1155.0,
+            647.359
+          ]
+        },
+        {
+          "page_index": 20,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "Cochran\nCOCH\nPLC\n\u201cDesigned around you.\u201d\nINDUSTRY HEADQUARTERS\nGourmet Pet Food Thorntonton, MP\nFOUNDED EMPLOYEES\n2013 240\nANNUAL REVENUE CHIEF EXECUTIVE WEBSITE\n$3,574,000,000.00 Theresa Young www.cochranplc.com",
+          "bbox": [
+            57.599999999999994,
+            310.7325,
+            554.4,
+            529.95
+          ],
+          "bbox_px": [
+            120.0,
+            647.359,
+            1155.0,
+            1104.063
+          ]
+        }
+      ],
+      "n_fragments": 2,
+      "flagged": false
+    },
+    {
+      "table_id": "table_0013",
+      "doc_instance_id": "unknown#1",
+      "doctype": "unknown",
+      "page_span": {
+        "start_page": 22,
+        "end_page": 23
+      },
+      "header_repeats_each_page": true,
+      "columns": [
+        {
+          "col_idx": 0
+        },
+        {
+          "col_idx": 1
+        },
+        {
+          "col_idx": 2
+        },
+        {
+          "col_idx": 3
+        },
+        {
+          "col_idx": 4
+        },
+        {
+          "col_idx": 5
+        },
+        {
+          "col_idx": 6
+        },
+        {
+          "col_idx": 7
+        },
+        {
+          "col_idx": 8
+        }
+      ],
+      "row_count_logical": 12,
+      "cells": [
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "#",
+          "bbox": [
+            0.0,
+            0.0,
+            68.0,
+            113.143
+          ],
+          "bbox_px": [
+            0.0,
+            0.0,
+            141.667,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Company",
+          "bbox": [
+            68.0,
+            0.0,
+            136.0,
+            113.143
+          ],
+          "bbox_px": [
+            141.667,
+            0.0,
+            283.333,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 2,
+          "is_header": true,
+          "text": "Industry",
+          "bbox": [
+            136.0,
+            0.0,
+            204.0,
+            113.143
+          ],
+          "bbox_px": [
+            283.333,
+            0.0,
+            425.0,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 3,
+          "is_header": true,
+          "text": "Founded",
+          "bbox": [
+            204.0,
+            0.0,
+            272.0,
+            113.143
+          ],
+          "bbox_px": [
+            425.0,
+            0.0,
+            566.667,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 4,
+          "is_header": true,
+          "text": "Revenue",
+          "bbox": [
+            272.0,
+            0.0,
+            340.0,
+            113.143
+          ],
+          "bbox_px": [
+            566.667,
+            0.0,
+            708.333,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 5,
+          "is_header": true,
+          "text": "Headquarters",
+          "bbox": [
+            340.0,
+            0.0,
+            408.0,
+            113.143
+          ],
+          "bbox_px": [
+            708.333,
+            0.0,
+            850.0,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 6,
+          "is_header": true,
+          "text": "Employees",
+          "bbox": [
+            408.0,
+            0.0,
+            476.0,
+            113.143
+          ],
+          "bbox_px": [
+            850.0,
+            0.0,
+            991.667,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 7,
+          "is_header": true,
+          "text": "Chief Exec.",
+          "bbox": [
+            476.0,
+            0.0,
+            544.0,
+            113.143
+          ],
+          "bbox_px": [
+            991.667,
+            0.0,
+            1133.333,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": -1,
+          "col_idx": 8,
+          "is_header": true,
+          "text": "Website",
+          "bbox": [
+            544.0,
+            0.0,
+            612.0,
+            113.143
+          ],
+          "bbox_px": [
+            1133.333,
+            0.0,
+            1275.0,
+            235.715
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "01",
+          "bbox": [
+            0.0,
+            113.143,
+            68.0,
+            226.286
+          ],
+          "bbox_px": [
+            0.0,
+            235.715,
+            141.667,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "NGUYEN-HERNANDEZ",
+          "bbox": [
+            68.0,
+            113.143,
+            136.0,
+            226.286
+          ],
+          "bbox_px": [
+            141.667,
+            235.715,
+            283.333,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "Specialty Coffee",
+          "bbox": [
+            136.0,
+            113.143,
+            204.0,
+            226.286
+          ],
+          "bbox_px": [
+            283.333,
+            235.715,
+            425.0,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "1993",
+          "bbox": [
+            204.0,
+            113.143,
+            272.0,
+            226.286
+          ],
+          "bbox_px": [
+            425.0,
+            235.715,
+            566.667,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "$443,000,000.00",
+          "bbox": [
+            272.0,
+            113.143,
+            340.0,
+            226.286
+          ],
+          "bbox_px": [
+            566.667,
+            235.715,
+            708.333,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "Wilsonfurt, LA",
+          "bbox": [
+            340.0,
+            113.143,
+            408.0,
+            226.286
+          ],
+          "bbox_px": [
+            708.333,
+            235.715,
+            850.0,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "520",
+          "bbox": [
+            408.0,
+            113.143,
+            476.0,
+            226.286
+          ],
+          "bbox_px": [
+            850.0,
+            235.715,
+            991.667,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 7,
+          "is_header": false,
+          "text": "Christine Clark",
+          "bbox": [
+            476.0,
+            113.143,
+            544.0,
+            226.286
+          ],
+          "bbox_px": [
+            991.667,
+            235.715,
+            1133.333,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 0,
+          "col_idx": 8,
+          "is_header": false,
+          "text": "www.nguyenhernandez.com",
+          "bbox": [
+            544.0,
+            113.143,
+            612.0,
+            226.286
+          ],
+          "bbox_px": [
+            1133.333,
+            235.715,
+            1275.0,
+            471.429
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "02",
+          "bbox": [
+            0.0,
+            226.286,
+            68.0,
+            339.429
+          ],
+          "bbox_px": [
+            0.0,
+            471.429,
+            141.667,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "RIOS-HENSLEY",
+          "bbox": [
+            68.0,
+            226.286,
+            136.0,
+            339.429
+          ],
+          "bbox_px": [
+            141.667,
+            471.429,
+            283.333,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "Biotechnology",
+          "bbox": [
+            136.0,
+            226.286,
+            204.0,
+            339.429
+          ],
+          "bbox_px": [
+            283.333,
+            471.429,
+            425.0,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "1993",
+          "bbox": [
+            204.0,
+            226.286,
+            272.0,
+            339.429
+          ],
+          "bbox_px": [
+            425.0,
+            471.429,
+            566.667,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "$6,371,000,000.00",
+          "bbox": [
+            272.0,
+            226.286,
+            340.0,
+            339.429
+          ],
+          "bbox_px": [
+            566.667,
+            471.429,
+            708.333,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "West Eriestown, NJ",
+          "bbox": [
+            340.0,
+            226.286,
+            408.0,
+            339.429
+          ],
+          "bbox_px": [
+            708.333,
+            471.429,
+            850.0,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "3,400",
+          "bbox": [
+            408.0,
+            226.286,
+            476.0,
+            339.429
+          ],
+          "bbox_px": [
+            850.0,
+            471.429,
+            991.667,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 7,
+          "is_header": false,
+          "text": "Alexandria Davenport",
+          "bbox": [
+            476.0,
+            226.286,
+            544.0,
+            339.429
+          ],
+          "bbox_px": [
+            991.667,
+            471.429,
+            1133.333,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 1,
+          "col_idx": 8,
+          "is_header": false,
+          "text": "www.rioshensley.com",
+          "bbox": [
+            544.0,
+            226.286,
+            612.0,
+            339.429
+          ],
+          "bbox_px": [
+            1133.333,
+            471.429,
+            1275.0,
+            707.144
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "03",
+          "bbox": [
+            0.0,
+            339.429,
+            68.0,
+            452.571
+          ],
+          "bbox_px": [
+            0.0,
+            707.144,
+            141.667,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "HUFFMAN AND SONS",
+          "bbox": [
+            68.0,
+            339.429,
+            136.0,
+            452.571
+          ],
+          "bbox_px": [
+            141.667,
+            707.144,
+            283.333,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "Consumer Robotics",
+          "bbox": [
+            136.0,
+            339.429,
+            204.0,
+            452.571
+          ],
+          "bbox_px": [
+            283.333,
+            707.144,
+            425.0,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "1978",
+          "bbox": [
+            204.0,
+            339.429,
+            272.0,
+            452.571
+          ],
+          "bbox_px": [
+            425.0,
+            707.144,
+            566.667,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "$5,734,000,000.00",
+          "bbox": [
+            272.0,
+            339.429,
+            340.0,
+            452.571
+          ],
+          "bbox_px": [
+            566.667,
+            707.144,
+            708.333,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "North Linda, MI",
+          "bbox": [
+            340.0,
+            339.429,
+            408.0,
+            452.571
+          ],
+          "bbox_px": [
+            708.333,
+            707.144,
+            850.0,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "15,000",
+          "bbox": [
+            408.0,
+            339.429,
+            476.0,
+            452.571
+          ],
+          "bbox_px": [
+            850.0,
+            707.144,
+            991.667,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 7,
+          "is_header": false,
+          "text": "Nicole Haney",
+          "bbox": [
+            476.0,
+            339.429,
+            544.0,
+            452.571
+          ],
+          "bbox_px": [
+            991.667,
+            707.144,
+            1133.333,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 2,
+          "col_idx": 8,
+          "is_header": false,
+          "text": "www.huffmanandsons.com",
+          "bbox": [
+            544.0,
+            339.429,
+            612.0,
+            452.571
+          ],
+          "bbox_px": [
+            1133.333,
+            707.144,
+            1275.0,
+            942.856
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "04",
+          "bbox": [
+            0.0,
+            452.571,
+            68.0,
+            565.714
+          ],
+          "bbox_px": [
+            0.0,
+            942.856,
+            141.667,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "AGUILAR LLC",
+          "bbox": [
+            68.0,
+            452.571,
+            136.0,
+            565.714
+          ],
+          "bbox_px": [
+            141.667,
+            942.856,
+            283.333,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "Biotechnology",
+          "bbox": [
+            136.0,
+            452.571,
+            204.0,
+            565.714
+          ],
+          "bbox_px": [
+            283.333,
+            942.856,
+            425.0,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "1972",
+          "bbox": [
+            204.0,
+            452.571,
+            272.0,
+            565.714
+          ],
+          "bbox_px": [
+            425.0,
+            942.856,
+            566.667,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "$1,259,000,000.00",
+          "bbox": [
+            272.0,
+            452.571,
+            340.0,
+            565.714
+          ],
+          "bbox_px": [
+            566.667,
+            942.856,
+            708.333,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "Petersberg, AK",
+          "bbox": [
+            340.0,
+            452.571,
+            408.0,
+            565.714
+          ],
+          "bbox_px": [
+            708.333,
+            942.856,
+            850.0,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "7,500",
+          "bbox": [
+            408.0,
+            452.571,
+            476.0,
+            565.714
+          ],
+          "bbox_px": [
+            850.0,
+            942.856,
+            991.667,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 7,
+          "is_header": false,
+          "text": "Alyssa Browning",
+          "bbox": [
+            476.0,
+            452.571,
+            544.0,
+            565.714
+          ],
+          "bbox_px": [
+            991.667,
+            942.856,
+            1133.333,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 3,
+          "col_idx": 8,
+          "is_header": false,
+          "text": "www.aguilarllc.com",
+          "bbox": [
+            544.0,
+            452.571,
+            612.0,
+            565.714
+          ],
+          "bbox_px": [
+            1133.333,
+            942.856,
+            1275.0,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "05",
+          "bbox": [
+            0.0,
+            565.714,
+            68.0,
+            678.857
+          ],
+          "bbox_px": [
+            0.0,
+            1178.571,
+            141.667,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "RAMIREZ GROUP",
+          "bbox": [
+            68.0,
+            565.714,
+            136.0,
+            678.857
+          ],
+          "bbox_px": [
+            141.667,
+            1178.571,
+            283.333,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "Cloud Software",
+          "bbox": [
+            136.0,
+            565.714,
+            204.0,
+            678.857
+          ],
+          "bbox_px": [
+            283.333,
+            1178.571,
+            425.0,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "1998",
+          "bbox": [
+            204.0,
+            565.714,
+            272.0,
+            678.857
+          ],
+          "bbox_px": [
+            425.0,
+            1178.571,
+            566.667,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "$113,000,000.00",
+          "bbox": [
+            272.0,
+            565.714,
+            340.0,
+            678.857
+          ],
+          "bbox_px": [
+            566.667,
+            1178.571,
+            708.333,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "New Melissa, NY",
+          "bbox": [
+            340.0,
+            565.714,
+            408.0,
+            678.857
+          ],
+          "bbox_px": [
+            708.333,
+            1178.571,
+            850.0,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "15,000",
+          "bbox": [
+            408.0,
+            565.714,
+            476.0,
+            678.857
+          ],
+          "bbox_px": [
+            850.0,
+            1178.571,
+            991.667,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 7,
+          "is_header": false,
+          "text": "Jonathan Bradley",
+          "bbox": [
+            476.0,
+            565.714,
+            544.0,
+            678.857
+          ],
+          "bbox_px": [
+            991.667,
+            1178.571,
+            1133.333,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 4,
+          "col_idx": 8,
+          "is_header": false,
+          "text": "www.ramirezgroup.com",
+          "bbox": [
+            544.0,
+            565.714,
+            612.0,
+            678.857
+          ],
+          "bbox_px": [
+            1133.333,
+            1178.571,
+            1275.0,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "06",
+          "bbox": [
+            0.0,
+            678.857,
+            68.0,
+            792.0
+          ],
+          "bbox_px": [
+            0.0,
+            1414.285,
+            141.667,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "RODRIGUEZ LLC",
+          "bbox": [
+            68.0,
+            678.857,
+            136.0,
+            792.0
+          ],
+          "bbox_px": [
+            141.667,
+            1414.285,
+            283.333,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 2,
+          "is_header": false,
+          "text": "Biotechnology",
+          "bbox": [
+            136.0,
+            678.857,
+            204.0,
+            792.0
+          ],
+          "bbox_px": [
+            283.333,
+            1414.285,
+            425.0,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 3,
+          "is_header": false,
+          "text": "1984",
+          "bbox": [
+            204.0,
+            678.857,
+            272.0,
+            792.0
+          ],
+          "bbox_px": [
+            425.0,
+            1414.285,
+            566.667,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 4,
+          "is_header": false,
+          "text": "$1,911,000,000.00",
+          "bbox": [
+            272.0,
+            678.857,
+            340.0,
+            792.0
+          ],
+          "bbox_px": [
+            566.667,
+            1414.285,
+            708.333,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 5,
+          "is_header": false,
+          "text": "South Raymondshire, CT",
+          "bbox": [
+            340.0,
+            678.857,
+            408.0,
+            792.0
+          ],
+          "bbox_px": [
+            708.333,
+            1414.285,
+            850.0,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 6,
+          "is_header": false,
+          "text": "520",
+          "bbox": [
+            408.0,
+            678.857,
+            476.0,
+            792.0
+          ],
+          "bbox_px": [
+            850.0,
+            1414.285,
+            991.667,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 7,
+          "is_header": false,
+          "text": "Michelle Ford",
+          "bbox": [
+            476.0,
+            678.857,
+            544.0,
+            792.0
+          ],
+          "bbox_px": [
+            991.667,
+            1414.285,
+            1133.333,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 22,
+          "row_idx": 5,
+          "col_idx": 8,
+          "is_header": false,
+          "text": "www.rodriguezllc.com",
+          "bbox": [
+            544.0,
+            678.857,
+            612.0,
+            792.0
+          ],
+          "bbox_px": [
+            1133.333,
+            1414.285,
+            1275.0,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": -1,
+          "col_idx": 0,
+          "is_header": true,
+          "text": "Registered Organizations",
+          "bbox": [
+            0.0,
+            0.0,
+            306.0,
+            113.143
+          ],
+          "bbox_px": [
+            0.0,
+            0.0,
+            637.5,
+            235.715
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": -1,
+          "col_idx": 1,
+          "is_header": true,
+          "text": "Profile Summaries",
+          "bbox": [
+            306.0,
+            0.0,
+            612.0,
+            113.143
+          ],
+          "bbox_px": [
+            637.5,
+            0.0,
+            1275.0,
+            235.715
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 6,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "OBRIEN-COLEMAN",
+          "bbox": [
+            0.0,
+            113.143,
+            306.0,
+            226.286
+          ],
+          "bbox_px": [
+            0.0,
+            235.715,
+            637.5,
+            471.429
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 6,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Relentlessly practical innovation.",
+          "bbox": [
+            306.0,
+            113.143,
+            612.0,
+            226.286
+          ],
+          "bbox_px": [
+            637.5,
+            235.715,
+            1275.0,
+            471.429
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 7,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "BOYD-STANLEY",
+          "bbox": [
+            0.0,
+            226.286,
+            306.0,
+            339.429
+          ],
+          "bbox_px": [
+            0.0,
+            471.429,
+            637.5,
+            707.144
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 7,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Where dreams take flight.",
+          "bbox": [
+            306.0,
+            226.286,
+            612.0,
+            339.429
+          ],
+          "bbox_px": [
+            637.5,
+            471.429,
+            1275.0,
+            707.144
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 8,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "FARMER, GARCIA AND SMITH",
+          "bbox": [
+            0.0,
+            339.429,
+            306.0,
+            452.571
+          ],
+          "bbox_px": [
+            0.0,
+            707.144,
+            637.5,
+            942.856
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 8,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "",
+          "bbox": [
+            306.0,
+            339.429,
+            612.0,
+            452.571
+          ],
+          "bbox_px": [
+            637.5,
+            707.144,
+            1275.0,
+            942.856
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 9,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "MELTON-TOWNSEND",
+          "bbox": [
+            0.0,
+            452.571,
+            306.0,
+            565.714
+          ],
+          "bbox_px": [
+            0.0,
+            942.856,
+            637.5,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 9,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Designed around you.",
+          "bbox": [
+            306.0,
+            452.571,
+            612.0,
+            565.714
+          ],
+          "bbox_px": [
+            637.5,
+            942.856,
+            1275.0,
+            1178.571
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 10,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "RICE-HERRERA",
+          "bbox": [
+            0.0,
+            565.714,
+            306.0,
+            678.857
+          ],
+          "bbox_px": [
+            0.0,
+            1178.571,
+            637.5,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 10,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Engineering tomorrow, today.",
+          "bbox": [
+            306.0,
+            565.714,
+            612.0,
+            678.857
+          ],
+          "bbox_px": [
+            637.5,
+            1178.571,
+            1275.0,
+            1414.285
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 11,
+          "col_idx": 0,
+          "is_header": false,
+          "text": "HODGES, THOMAS AND ADAMS",
+          "bbox": [
+            0.0,
+            678.857,
+            306.0,
+            792.0
+          ],
+          "bbox_px": [
+            0.0,
+            1414.285,
+            637.5,
+            1650.0
+          ]
+        },
+        {
+          "page_index": 23,
+          "row_idx": 11,
+          "col_idx": 1,
+          "is_header": false,
+          "text": "Built for what\u2019s next.",
+          "bbox": [
+            306.0,
+            678.857,
+            612.0,
+            792.0
+          ],
+          "bbox_px": [
+            637.5,
+            1414.285,
+            1275.0,
+            1650.0
+          ]
+        }
+      ],
+      "n_fragments": 2,
+      "flagged": false
+    }
+  ],
+  "charts": [],
+  "cascade": {
+    "classification": {
+      "total_pages": 24,
+      "heuristic": 0,
+      "carry_forward": 0,
+      "llm_calls": 24,
+      "escalation_rate": 1.0,
+      "escalation_pct": "100.0%",
+      "estimated_cost_usd": 0.0039,
+      "cost_per_page_usd": 0.000162
+    },
+    "stitch": {
+      "total_pairs": 18,
+      "auto_merge": 11,
+      "auto_merge_pct": "61.1%",
+      "auto_reject": 7,
+      "llm_calls": 0,
+      "escalation_rate": 0.0,
+      "escalation_pct": "0.0%",
+      "flagged": 0,
+      "estimated_cost_usd": 0.0
+    },
+    "total_cost_usd": 0.0039
+  }
+}

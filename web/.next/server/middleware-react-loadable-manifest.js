@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app/page.tsx -> @/components/PdfViewer\":{\"id\":\"app/page.tsx -> @/components/PdfViewer\",\"files\":[\"static/css/_app-pages-browser_components_PdfViewer_tsx.css\",\"static/chunks/_app-pages-browser_components_PdfViewer_tsx.js\"]}}"
